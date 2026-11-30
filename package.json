@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "prebuild": "python3 scripts/check_firmas.py",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
