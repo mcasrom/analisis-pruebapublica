@@ -125,4 +125,4 @@ La pregunta que deja el 29N no es solo quién ha vulnerado la ley. Es si una pro
 
 *Este artículo no reproduce resultados de sondeos ni atribuye intenciones. Describe un mecanismo de circulación y su marco legal.*
 
-*Nota sobre el proceso de elaboración:* he elaborado este artículo con asistencia de IA generativa para la documentación, el contraste y la edición, bajo mi supervisión y responsabilidad. La verificación de cifras y enlaces es manual. Los errores de hecho, si los hay, son responsabilidad del autor y se corregirán. — **@pruebapublica***
+*Nota sobre el proceso de elaboración:* he elaborado este artículo con asistencia de IA generativa para la documentación, el contraste y la edición, bajo mi supervisión y responsabilidad. La verificación de cifras y enlaces es manual. Los errores de hecho, si los hay, son responsabilidad del autor y se corregirán. — **@pruebapublica**.*
