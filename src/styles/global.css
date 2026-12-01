@@ -64,6 +64,8 @@ html.dark .prose-editorial blockquote {
 .prose-editorial {
   font-size: 1.0625rem;
   line-height: 1.75;
+  min-width: 0;
+  max-width: 100%;
 }
 .prose-editorial h1, .prose-editorial h2, .prose-editorial h3 {
   font-family: Georgia, "Times New Roman", serif;
@@ -117,8 +119,14 @@ html.dark .prose-editorial blockquote {
 @media (max-width: 640px) {
   .prose-editorial table {
     display: block;
+    width: 100%;
+    max-width: 100%;
     overflow-x: auto;
     white-space: normal;
+    -webkit-overflow-scrolling: touch;
+  }
+  .prose-editorial th, .prose-editorial td {
+    overflow-wrap: anywhere;
   }
 }
 
@@ -168,4 +176,9 @@ html.sepia .text-slate-900 {
 
 html.sepia .hover\:text-accent-600:hover {
   color: var(--color-accent-600);
+}
+
+/* Header: evitar desbordamiento en pantallas muy estrechas */
+@media (max-width: 380px) {
+  header nav a[href^="https://bsky.app"] { display: none; }
 }

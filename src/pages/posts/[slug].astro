@@ -112,6 +112,7 @@ const serieDesc: Record<string, string> = {
   'Fábulas del análisis': 'Diez fábulas para pensar el método del análisis',
   'Método': 'Herramientas para leer datos, encuestas y conceptos sin convertirlos en certezas',
   'Vivienda y poder': 'Cuatro entregas sobre propiedad, suelo y vivienda protegida en España',
+  'Marruecos 2026': 'Serie sobre la estrategia marroquí en el Magreb y el Sahel',
 };
 const seriePosts = serieNombre
   ? todos
@@ -210,7 +211,7 @@ const faqLd = faq.length
   <a href="/" class="text-sm text-slate-500 hover:text-accent-600 dark:hover:text-accent-400">← Volver</a>
 
   <div class="mt-6 grid gap-10 lg:grid-cols-[1fr_320px]">
-    <article>
+    <article class="min-w-0">
       <header>
         <div class="flex items-center gap-3 text-sm text-slate-500">
           <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time>

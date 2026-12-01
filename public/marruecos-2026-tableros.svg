@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="t d">
+<title id="t">Marruecos y sus cinco tableros</title>
+<desc id="d">Esquema con cinco tableros: Sáhara, Atlántico, alianzas, defensa y economía. No es una cadena causal.</desc>
+<rect width="1000" height="500" fill="#f8fafc"/>
+<text x="50" y="52" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#0f172a">Marruecos: cinco tableros</text>
+<text x="50" y="78" font-family="system-ui,sans-serif" font-size="14" fill="#64748b">Una estrategia se refuerza en varios frentes; no es una prueba de intención ni una cadena causal.</text>
+<g font-family="system-ui,sans-serif">
+  <rect x="405" y="185" width="190" height="130" rx="20" fill="#0f172a"/>
+  <text x="500" y="235" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">Marruecos</text>
+  <text x="500" y="262" text-anchor="middle" font-size="13" fill="#cbd5e1">potencia media</text>
+  <text x="500" y="284" text-anchor="middle" font-size="13" fill="#f97316">necesaria para varios</text>
+
+  <path d="M405 220 L310 145" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M595 220 L690 145" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M405 280 L310 355" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M595 280 L690 355" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M500 185 L500 120" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="7 6"/>
+
+  <g>
+    <rect x="50" y="105" width="250" height="92" rx="14" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="70" y="136" font-size="13" font-weight="700" fill="#c2410c">01 · SÁHARA</text>
+    <text x="70" y="162" font-size="17" font-weight="700" fill="#0f172a">Lente diplomática</text>
+    <text x="70" y="182" font-size="12" fill="#64748b">2797 · fin de la MINURSO</text>
+  </g>
+  <g>
+    <rect x="375" y="40" width="250" height="92" rx="14" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="395" y="71" font-size="13" font-weight="700" fill="#c2410c">02 · ATLÁNTICO</text>
+    <text x="395" y="97" font-size="17" font-weight="700" fill="#0f172a">Geoeconomía</text>
+    <text x="395" y="117" font-size="12" fill="#64748b">puertos · corredores · Sahel</text>
+  </g>
+  <g>
+    <rect x="700" y="105" width="250" height="92" rx="14" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="720" y="136" font-size="13" font-weight="700" fill="#c2410c">03 · ALIANZAS</text>
+    <text x="720" y="162" font-size="17" font-weight="700" fill="#0f172a">Washington e Israel</text>
+    <text x="720" y="182" font-size="12" fill="#64748b">defensa · tecnología · diplomacia</text>
+  </g>
+  <g>
+    <rect x="85" y="350" width="250" height="92" rx="14" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="105" y="381" font-size="13" font-weight="700" fill="#c2410c">04 · DEFENSA</text>
+    <text x="105" y="407" font-size="17" font-weight="700" fill="#0f172a">De comprador a fabricante</text>
+    <text x="105" y="427" font-size="12" fill="#64748b">ensamblaje · industria incipiente</text>
+  </g>
+  <g>
+    <rect x="665" y="350" width="250" height="92" rx="14" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="685" y="381" font-size="13" font-weight="700" fill="#c2410c">05 · ECONOMÍA</text>
+    <text x="685" y="407" font-size="17" font-weight="700" fill="#0f172a">Fosfatos, energía y agua</text>
+    <text x="685" y="427" font-size="12" fill="#64748b">OCP · renovables · desalación</text>
+  </g>
+</g>
+<text x="50" y="482" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">Elaboración propia. Los tableros se refuerzan entre sí; el esquema no demuestra coordinación ni intención.</text>
+</svg>
