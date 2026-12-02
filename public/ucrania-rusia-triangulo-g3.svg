@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="g3-title g3-desc">
+<title id="g3-title">Triángulo desigual entre EEUU, China y Rusia</title>
+<desc id="g3-desc">Diagrama conceptual: China aporta economía y paciencia; EEUU, fuerza militar y volatilidad; Rusia, capacidad de daño y dependencia. Europa queda fuera del triángulo.</desc>
+<rect width="900" height="430" rx="14" fill="#f8fafc"/>
+<text x="42" y="46" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#64748b" letter-spacing="1.4">EL NUEVO TABLERO · LECTURA</text>
+<text x="42" y="72" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#0f172a">Un triángulo desigual, no un G3</text>
+<path d="M230 310 L690 310 L460 128 Z" fill="#eef5f8" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="230" cy="310" r="56" fill="#0f172a"/><text x="230" y="304" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="16" font-weight="700">EEUU</text><text x="230" y="324" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">militar + volatilidad</text>
+<circle cx="690" cy="310" r="56" fill="#0f172a"/><text x="690" y="304" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="16" font-weight="700">China</text><text x="690" y="324" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">economía + paciencia</text>
+<circle cx="460" cy="128" r="56" fill="#f97316"/><text x="460" y="122" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="16" font-weight="700">Rusia</text><text x="460" y="142" text-anchor="middle" fill="#fff7ed" font-family="system-ui,sans-serif" font-size="11">daño + dependencia</text>
+<text x="460" y="246" text-anchor="middle" fill="#475569" font-family="system-ui,sans-serif" font-size="12">negociación directa, intereses cruzados</text>
+<text x="460" y="266" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="11">sin alianza ni proyecto común</text>
+<rect x="54" y="342" width="360" height="48" rx="9" fill="#fff7ed" stroke="#fdba74"/>
+<text x="234" y="362" text-anchor="middle" fill="#9a3412" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Europa: no es una de las tres potencias</text>
+<text x="234" y="380" text-anchor="middle" fill="#9a3412" font-family="system-ui,sans-serif" font-size="11">pero es quien más se juega en la partida</text>
+<text x="42" y="414" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Diagrama conceptual. Tamaño y posición son ilustrativos; no miden poder de forma cuantitativa.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="tl-title tl-desc">
+<title id="tl-title">Cronología de la guerra de Ucrania, 2014-2026</title>
+<desc id="tl-desc">Hitos: Crimea y Donbás, invasión de 2022, desgaste, presión rusa, guerra de Irán, cumbre de Shenzhen y negociación sin alto el fuego.</desc>
+<rect width="900" height="300" rx="14" fill="#f8fafc"/>
+<text x="42" y="46" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#64748b" letter-spacing="1.4">CRONOLOGÍA MÍNIMA · 2014–2026</text>
+<line x1="58" y1="166" x2="842" y2="166" stroke="#cbd5e1" stroke-width="3"/>
+<line x1="58" y1="166" x2="806" y2="166" stroke="#f97316" stroke-width="3"/>
+<g font-family="system-ui,sans-serif" fill="#0f172a">
+  <circle cx="112" cy="166" r="7" fill="#0f172a"/><text x="112" y="198" text-anchor="middle" font-size="13" font-weight="700">2014</text><text x="112" y="216" text-anchor="middle" font-size="11" fill="#64748b">Crimea y Donbás</text>
+  <circle cx="268" cy="166" r="7" fill="#0f172a"/><text x="268" y="142" text-anchor="middle" font-size="13" font-weight="700">2022</text><text x="268" y="124" text-anchor="middle" font-size="11" fill="#64748b">Invasión</text>
+  <circle cx="430" cy="166" r="7" fill="#0f172a"/><text x="430" y="198" text-anchor="middle" font-size="13" font-weight="700">2023–24</text><text x="430" y="216" text-anchor="middle" font-size="11" fill="#64748b">Desgaste</text>
+  <circle cx="590" cy="166" r="7" fill="#0f172a"/><text x="590" y="142" text-anchor="middle" font-size="13" font-weight="700">2025</text><text x="590" y="124" text-anchor="middle" font-size="11" fill="#64748b">Presión rusa</text>
+  <circle cx="730" cy="166" r="9" fill="#f97316"/><text x="730" y="198" text-anchor="middle" font-size="13" font-weight="700">2026</text><text x="730" y="216" text-anchor="middle" font-size="11" fill="#64748b">Irán · Shenzhen</text>
+  <circle cx="824" cy="166" r="5" fill="#f97316"/><text x="824" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#c2410c">2 dic</text>
+</g>
+<text x="42" y="264" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">Hitos documentados. La secuencia no implica una relación causal única ni una predicción.</text>
+</svg>
