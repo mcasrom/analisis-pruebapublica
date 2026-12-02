@@ -1,7 +1,7 @@
 ---
 title: "Atlas Zona Gris: documentar la infraestructura crítica sin atribuir"
 description: "23 acontecimientos, 9 categorías y 0 confirmados. Qué puede y qué no puede decir un atlas documental de infraestructura crítica."
-pubDate: 2026-12-02
+pubDate: 2026-12-02T16:20:00Z
 author: "M. Castillo"
 assisted: "GenAI (documentación, contraste y redacción asistida)"
 tags: ["zona gris", "infraestructura crítica", "OSINT", "seguridad", "geopolítica", "datos abiertos", "Atlas Zona Gris"]
