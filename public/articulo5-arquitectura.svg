@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="a-title a-desc">
+<title id="a-title">Arquitectura de influencia y dependencia de la defensa colectiva</title>
+<desc id="a-desc">Esquema conceptual: el Consejo del Atlántico Norte en el centro; estados soberanos, estructura militar y capacidades nacionales alrededor; Estados Unidos aporta capacidades estratégicas.</desc>
+<rect width="900" height="560" rx="14" fill="#f8fafc"/>
+<text x="42" y="44" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#64748b" letter-spacing="1.4">ARQUITECTURA DE INFLUENCIA</text>
+<text x="42" y="70" font-family="Georgia,serif" font-size="25" font-weight="700" fill="#0f172a">Una red de compromisos, no un ejército único</text>
+<g font-family="system-ui,sans-serif">
+  <circle cx="450" cy="300" r="248" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle cx="450" cy="300" r="184" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <rect x="300" y="250" width="300" height="100" rx="14" fill="#0f172a"/>
+  <text x="450" y="288" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">CONSEJO DEL ATLÁNTICO NORTE</text>
+  <text x="450" y="310" text-anchor="middle" fill="#cbd5e1" font-size="11">decisión política · consenso</text>
+  <text x="450" y="328" text-anchor="middle" fill="#cbd5e1" font-size="11">32 Estados soberanos</text>
+  <rect x="356" y="368" width="188" height="58" rx="10" fill="#1d5f92"/><text x="450" y="391" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Estructura militar</text><text x="450" y="409" text-anchor="middle" fill="#dbeafe" font-size="10">planificación y coordinación</text>
+  <path d="M450 350 L450 368" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar2)"/>
+  <path d="M450 426 L450 452" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar2)"/>
+  <rect x="300" y="452" width="300" height="52" rx="10" fill="#e2e8f0"/><text x="450" y="473" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700">Fuerzas nacionales</text><text x="450" y="490" text-anchor="middle" fill="#64748b" font-size="10">aportadas por cada Estado</text>
+  <g font-size="11" fill="#334155">
+    <text x="155" y="135" text-anchor="middle" font-weight="700">EEUU</text><text x="155" y="151" text-anchor="middle" font-size="9.5" fill="#64748b">disuasión nuclear · inteligencia · transporte</text>
+    <text x="735" y="135" text-anchor="middle" font-weight="700">EUROPA</text><text x="735" y="151" text-anchor="middle" font-size="9.5" fill="#64748b">fuerzas · industria · territorio</text>
+    <text x="155" y="470" text-anchor="middle" font-weight="700">CANADÁ</text><text x="155" y="486" text-anchor="middle" font-size="9.5" fill="#64748b">Atlántico norte · capacidades</text>
+    <text x="735" y="470" text-anchor="middle" font-weight="700">TURQUÍA</text><text x="735" y="486" text-anchor="middle" font-size="9.5" fill="#64748b">mar Negro · Mediterráneo · Cáucaso</text>
+  </g>
+  <defs><marker id="ar2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#94a3b8"/></marker></defs>
+</g>
+<text x="42" y="536" font-family="system-ui,sans-serif" font-size="10.5" fill="#94a3b8">Representación conceptual. No es un organigrama de mando ni una medición cuantitativa del poder militar.</text>
+</svg>
