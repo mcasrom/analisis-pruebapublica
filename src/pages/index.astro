@@ -3,6 +3,7 @@
 import Layout from '../layouts/Layout.astro';
 import Sidebar from '../components/Sidebar.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
+import TelegramCta from '../components/TelegramCta.astro';
 import { getCollection } from 'astro:content';
 import { getLikes } from '../lib/db';
 import { readingTimeLabel } from '../lib/readingTime';
@@ -95,6 +96,10 @@ const jsonLd = {
 
   <section class="mx-auto mb-12 max-w-2xl">
     <NewsletterForm variante="card" />
+  </section>
+
+  <section class="mx-auto mb-12 max-w-2xl">
+    <TelegramCta />
   </section>
 
   <div class="grid gap-10 lg:grid-cols-[1fr_320px]">

@@ -6,6 +6,7 @@ import LikeButton from '../../components/LikeButton.astro';
 import CommentForm from '../../components/CommentForm.astro';
 import CommentList from '../../components/CommentList.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
+import TelegramCta from '../../components/TelegramCta.astro';
 import { getCollection } from 'astro:content';
 import { getLikes } from '../../lib/db';
 import { readingTimeLabel } from '../../lib/readingTime';
@@ -283,6 +284,10 @@ const faqLd = faq.length
 
       <div class="mt-10 rounded-2xl border border-accent-300 bg-accent-50/50 p-6 dark:border-accent-700 dark:bg-accent-950/30">
         <NewsletterForm variante="inline" />
+      </div>
+
+      <div class="mt-8">
+        <TelegramCta compact />
       </div>
 
       <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 dark:border-slate-800">
