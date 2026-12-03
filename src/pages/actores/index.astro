@@ -1,0 +1,32 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { ACTORES } from '../../actores';
+---
+
+<Layout title="Fichas de actores · Análisis" description="Fichas descriptivas de Marruecos, Argelia y la OTAN: instituciones, objetivos, capacidades, dependencias y límites." url="/actores/">
+  <p class="text-sm uppercase tracking-widest text-slate-500 dark:text-slate-400">Referencia</p>
+  <h1 class="mt-2 font-serif text-4xl font-bold text-slate-900 dark:text-white">Fichas de actores</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-600 dark:text-slate-300">
+    Fichas descriptivas para situar a los actores que aparecen en los análisis. No son
+    evaluaciones de amenaza ni atribuciones de intención.
+  </p>
+
+  <div class="mt-8 grid gap-5 md:grid-cols-2">
+    {ACTORES.map((a) => (
+      <section class="rounded-2xl border border-slate-200 p-6 dark:border-slate-700">
+        <p class="text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">{a.tipo}</p>
+        <h2 class="mt-2 font-serif text-2xl font-bold text-slate-900 dark:text-white">
+          <a href={`/actores/${a.slug}/`} class="hover:text-accent-600 dark:hover:text-accent-400">{a.nombre}</a>
+        </h2>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">{a.resumen}</p>
+        <a href={`/actores/${a.slug}/`} class="mt-4 inline-flex text-sm font-semibold text-accent-700 hover:underline dark:text-accent-400">Abrir la ficha →</a>
+      </section>
+    ))}
+  </div>
+
+  <p class="mt-8 text-sm text-slate-500 dark:text-slate-400">
+    <a href="/investigaciones" class="hover:text-accent-600 dark:hover:text-accent-400">Investigaciones</a>
+    · <a href="/lineas" class="hover:text-accent-600 dark:hover:text-accent-400">Líneas</a>
+    · <a href="/como-se-construyen/" class="hover:text-accent-600 dark:hover:text-accent-400">Método</a>
+  </p>
+</Layout>
