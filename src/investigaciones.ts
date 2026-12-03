@@ -58,6 +58,7 @@ export const INVESTIGACIONES: Investigacion[] = [
       'presupuesto-europeo-2028-2034-poder-autonomia-estrategica',
       'geopolitica-aranceles-2026',
       'quien-paga-el-arancel-2026',
+      'otan-umbral-hibrido-detectar-no-es-decidir',
     ],
     pendientes: [
       'La OTAN y el flanco sur: qué amenazas quedan fuera del debate europeo.',
