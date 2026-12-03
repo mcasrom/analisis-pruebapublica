@@ -11,6 +11,9 @@ const posts = defineCollection({
     pubDate: z.coerce.date(),
     tags: z.array(z.string()).default([]),
     image: z.string().optional(),
+    image_alt: z.string().optional(),
+    social_x: z.string().optional(),
+    social_bsky: z.string().optional(),
     categoria: z.string().default('análisis'),
     linea: z.enum([
       'orden-internacional',
