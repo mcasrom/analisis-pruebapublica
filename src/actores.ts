@@ -169,7 +169,7 @@ export const ACTORES: Actor[] = [
       'Dificultad de sostener conflictos largos con munición y logística limitadas.',
     ],
     espana: [
-      'España es aliado fundador de la estructura actual y participa en misiones.',
+      'España es miembro desde 1982 y participa en mandos, misiones y planificación aliada.',
       'La defensa española se planifica en marcos nacional, UE y OTAN.',
       'El flanco sur y el Mediterráneo son su área de interés directo.',
     ],
