@@ -32,6 +32,8 @@ Mauritania aparece poco en los titulares. Aparece en las rutas: el hierro que sa
 
 No lo es. Mauritania es una **bisagra**: une espacios que no se entienden por separado. Pero bisagra no significa control. Su posición le da influencia; sus dependencias le ponen límites. La pregunta útil no es “¿es importante?”, sino **qué controla realmente y de qué depende**.
 
+Esta pieza forma parte de la investigación [El Mediterráneo occidental](/investigaciones/mediterraneo-occidental/) y dialoga con el análisis de [Marruecos](/posts/marruecos-2026-cinco-tableros/), la ficha de [Argelia](/actores/argelia/) y la lectura de [Ceuta](/posts/ceuta-cuatro-capas/).
+
 ![Mapa de Mauritania y sus cuatro vectores: Atlántico y Canarias, Sahel, Magreb y recursos. Esquema cartográfico, no a escala.](/mauritania-bisagra-mapa.svg)
 
 ## Cuatro vectores, no una etiqueta
