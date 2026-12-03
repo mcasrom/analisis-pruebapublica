@@ -17,6 +17,7 @@ faq:
   - q: "¿En qué se diferencia del Corolario Trump-Monroe?"
     a: "El Corolario lleva el nombre de una sola administración y no ha demostrado sobrevivir a un relevo político (doctrina en construcción). El «extranjero cercano» atraviesa gobiernos rusos desde 1991 y sobrevive a cada cambio, que es la prueba que exige el marco de esta serie."
 draft: false
+linea: "orden-internacional"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

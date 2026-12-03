@@ -18,6 +18,7 @@ faq:
   - q: "¿En qué se diferencia del «extranjero cercano» ruso?"
     a: "El ruso atraviesa tres décadas y varios gobiernos (doctrina plena); el chino depende aún de una sola generación dirigente. Misma vara, distinto resultado."
 draft: false
+linea: "orden-internacional"
 ---
 
 # La «comunidad de destino compartido» de China

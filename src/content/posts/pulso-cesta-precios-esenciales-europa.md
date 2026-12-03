@@ -29,6 +29,7 @@ auditoria_editorial:
   conclusiones: 2
 no_social: true
 draft: false
+linea: "economia-soberania"
 ---
 
 ¿Cómo evolucionan los gastos cotidianos en Europa? ¿Suben de la misma manera en España, Alemania, Francia, Italia y Portugal? ¿Qué categorías explican las diferencias? Son preguntas aparentemente sencillas, pero responderlas exige distinguir entre conceptos que a menudo se mezclan en el debate público: inflación, coste de vida, precios de consumo y capacidad adquisitiva.

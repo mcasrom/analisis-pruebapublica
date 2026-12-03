@@ -21,6 +21,7 @@ faq:
     a: "Se puede documentar un desvío concreto en el 29N. Para hablar de sesgo sistemático hace falta una serie histórica y comparaciones equivalentes, no dos olas de la misma elección."
   - q: "¿Los datos ya son oficiales?"
     a: "No. Este texto se apoya en el escrutinio provisional del 99,99 %. Los resultados oficiales son los del escrutinio general de las juntas electorales, del 4 al 7 de diciembre."
+linea: "archivo-29n"
 ---
 
 **Tres puntos clave**

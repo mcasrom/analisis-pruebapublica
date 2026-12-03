@@ -23,6 +23,7 @@ faq:
     a: "No con la tabla agregada. Harían falta microdatos o un panel para conocer su distribución, su probabilidad de voto y su destino."
   - q: "¿El CIS 3584 permite estimar el voto provincial?"
     a: "Publica voto directo ponderado por provincia y horquillas de escaños, pero no una estimación provincial de voto. Para eso hacen falta microdatos y un modelo."
+linea: "archivo-29n"
 ---
 
 La campaña del 29N empieza con una pregunta recurrente: ¿qué harán los indecisos? La pregunta es razonable, pero la respuesta fácil —“se repartirán entre los partidos”— no se sostiene con los datos que tenemos.

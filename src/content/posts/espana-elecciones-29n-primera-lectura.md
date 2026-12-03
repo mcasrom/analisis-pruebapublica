@@ -18,6 +18,7 @@ faq:
     a: "El día de la convocatoria se registraron 2.013 eventos, unas diez veces el volumen habitual (~200/día). Es cobertura de una noticia grande, no una señal de coordinación por sí sola."
   - q: "¿Qué puede y qué no puede decir el radar aquí?"
     a: "Puede describir forma (repetición, amplificación, eco) con evidencia descargable. No atribuye partidos, candidatos ni actores, no confirma bulos y no ve X, TikTok ni WhatsApp."
+linea: "archivo-29n"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

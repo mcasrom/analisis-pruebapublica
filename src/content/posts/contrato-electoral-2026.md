@@ -30,6 +30,7 @@ faq:
     a: "No. Una ley puede ser un paso necesario, pero no demuestra por sí sola que el servicio o la política hayan llegado a la ciudadanía."
   - q: "¿Este artículo hace un ranking de partidos?"
     a: "No. Propone un método de verificación y evita convertir la evaluación en una nota ideológica."
+linea: "poder-instituciones"
 ---
 
 # El contrato electoral

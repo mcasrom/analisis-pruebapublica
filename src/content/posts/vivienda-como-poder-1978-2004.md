@@ -11,6 +11,7 @@ draft: false
 serie: "Vivienda y poder"
 serie_numero: 1
 abstract_en: "Between 1978 and 2004 Spain shaped a housing model centred on ownership, while social housing never became a large public rental stock. First of three essays on the geopolitics of housing in Spain."
+linea: "economia-soberania"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

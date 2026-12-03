@@ -1,0 +1,40 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+import { INVESTIGACIONES } from '../../investigaciones';
+
+const posts = new Map((await getCollection('posts')).filter((p) => !p.data.draft).map((p) => [p.slug, p]));
+const abiertas = INVESTIGACIONES.map((inv) => ({
+  inv,
+  items: inv.articulos.map((s) => posts.get(s)).filter(Boolean),
+}));
+---
+
+<Layout title="Investigaciones tractoras · Análisis" description="Tres investigaciones abiertas: poder invisible, soberanía europea y Mediterráneo occidental." url="/investigaciones/">
+  <p class="text-sm uppercase tracking-widest text-slate-500 dark:text-slate-400">Investigación</p>
+  <h1 class="mt-2 font-serif text-4xl font-bold text-slate-900 dark:text-white">Tres investigaciones tractoras</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-600 dark:text-slate-300">
+    No son secciones. Son preguntas de fondo que conectan artículos y marcan qué falta por documentar.
+  </p>
+
+  <div class="mt-8 grid gap-5">
+    {abiertas.map(({ inv, items }) => (
+      <section class="rounded-2xl border border-slate-200 p-6 dark:border-slate-700">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white">
+            <a href={`/investigaciones/${inv.slug}/`} class="hover:text-accent-600 dark:hover:text-accent-400">{inv.nombre}</a>
+          </h2>
+          <span class="text-sm text-slate-400">{items.length} artículos publicados</span>
+        </div>
+        <p class="mt-2 font-medium text-slate-700 dark:text-slate-200">{inv.pregunta}</p>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">{inv.resumen}</p>
+        <a href={`/investigaciones/${inv.slug}/`} class="mt-4 inline-flex text-sm font-semibold text-accent-700 hover:underline dark:text-accent-400">Abrir la investigación →</a>
+      </section>
+    ))}
+  </div>
+
+  <p class="mt-8 text-sm text-slate-500 dark:text-slate-400">
+    <a href="/lineas" class="hover:text-accent-600 dark:hover:text-accent-400">Volver a Líneas</a>
+    · <a href="/como-se-construyen/" class="hover:text-accent-600 dark:hover:text-accent-400">Cómo se construyen los análisis</a>
+  </p>
+</Layout>

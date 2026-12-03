@@ -22,6 +22,7 @@ faq:
     a: "No. Solo analiza la circulación internacional de la información y el marco legal; no reproduce porcentajes ni estimaciones."
   - q: "¿La veda termina el día de la votación?"
     a: "La veda de sondeos son los cinco días anteriores. La jornada electoral tiene su propio régimen y no se confunde con la publicación de encuestas."
+linea: "archivo-29n"
 ---
 
 **Tres puntos clave**

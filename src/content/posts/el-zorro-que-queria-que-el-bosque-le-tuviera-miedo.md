@@ -20,6 +20,7 @@ faq:
     a: "No. Demuestra que se está empleando la posibilidad de escalada como instrumento de comunicación estratégica. Pasar de ahí a «va a usarla» exige evidencia que una declaración, por sí sola, no aporta."
   - q: "¿Qué es el dilema de seguridad?"
     a: "La paradoja por la que las medidas defensivas de un actor pueden ser leídas por otro como preparación ofensiva, lo que empuja a este a armarse también. Ninguno quiere atacar, pero ambos reaccionan a lo que creen que el otro podría hacer. La búsqueda de seguridad puede producir más inseguridad."
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

@@ -10,6 +10,7 @@ image: "/geopolitica-aranceles-og.png"
 draft: false
 serie: "Geopolítica 101"
 serie_numero: 8
+linea: "economia-soberania"
 ---
 
 > **Serie Geopolítica 101.** Este es el post 8 de la serie que comenzó con *¿Qué es la geopolítica?* y continúa con petróleo, cables submarinos, el Ártico, la IA, el espacio y PISA. En esta entrega examinamos cómo el comercio internacional se ha convertido en el campo de batalla de una nueva era de rivalidad estratégica.

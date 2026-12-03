@@ -11,6 +11,7 @@ draft: false
 serie: "Vivienda y poder"
 serie_numero: 2
 abstract_en: "Protected housing completions in Spain peaked in 2008 (68,587) and fell to 4,938 in 2017. What the data show — and why they are not enough to explain the causes. Second of three essays."
+linea: "economia-soberania"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

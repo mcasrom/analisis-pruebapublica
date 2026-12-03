@@ -8,6 +8,7 @@ categoria: "análisis"
 author: "M. Castillo"
 assisted: "GenAI (investigación y redacción asistida)"
 draft: false
+linea: "metodo-fabulas"
 ---
 
 Este blog nació de una convicción sencilla: el poder funciona mejor cuando nadie lo mira. Y el trabajo de mirarlo — con contexto, datos y sin afiliación — es una forma de servir al lector.

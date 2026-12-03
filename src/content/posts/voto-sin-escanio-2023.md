@@ -21,6 +21,7 @@ faq:
     a: "No. La media es nacional y no contiene la distribución provincial que exige D'Hondt. Sin encuestas por circunscripción no se puede estimar cuántos votos quedarían sin escaño."
 draft: false
 no_social: true
+linea: "poder-instituciones"
 ---
 
 En las elecciones generales de 2023, **1.930.424 votos no eligieron ningún diputado en su provincia**. Es el **7,82 % de los votos válidos**. La cifra impresiona, pero no significa que casi dos millones de votos desaparecieran: significa que no se tradujeron en un escaño por esa circunscripción.

@@ -26,6 +26,7 @@ faq:
     a: "No hay una adscripción declarada. Es una red anónima y heterogénea; no uso un eje izquierda-derecha. La adscripción, cuando exista, debe ser del convocante y estar documentada."
   - q: "¿Por qué no hay TikTok ni WhatsApp?"
     a: "Porque el radar no los captura. Lee Bluesky, Google News, RSS y canales públicos de Telegram; no entra en grupos privados, DMs ni cuentas personales."
+linea: "poder-instituciones"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

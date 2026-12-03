@@ -21,6 +21,7 @@ faq:
   - q: "¿Se puede calcular el resultado a partir de la participación histórica?"
     a: "No. La participación no determina por sí sola el reparto de escaños. Sin encuestas provinciales y un modelo validado no se puede convertir un escenario de participación en un resultado electoral."
 draft: false
+linea: "archivo-29n"
 ---
 
 **Este texto no contiene sondeos actuales.** No hay porcentajes de intención de voto, ni rangos de encuestas, ni una estimación de escaños. La pregunta es otra: qué permite medir el archivo del 29N sobre la participación y qué no permite afirmar antes de que se abran los colegios.

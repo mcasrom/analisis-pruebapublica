@@ -18,6 +18,7 @@ faq:
     a: "Pasado el plazo, algo ha cambiado en la posición de alguna parte: nuevas opciones, presión acumulada, alternativas generadas. Si se llega al mismo punto de partida con una fecha más tardía, el aplazamiento era el sustituto de decidir."
 serie: "Fábulas del análisis"
 serie_numero: 1
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

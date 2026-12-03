@@ -18,6 +18,7 @@ faq:
   - q: "¿Puedo usar los datos?"
     a: "Sí, el Excel oficial del Atlas es público y descargable. En el texto enlazo la fuente primaria; las cifras de este análisis salen de sus hojas Table_ranked y Dataset_timeseries."
 draft: false
+linea: "poder-instituciones"
 ---
 
 La impunidad no es solo que un crimen quede sin castigo. Es, en su sentido más amplio, el ejercicio del poder sin rendición de cuentas. Con esa definición trabaja el **Atlas de la Impunidad**, que Eurasia Group publicó en su cuarta edición el 29 de junio de 2026 y que *Foreign Policy* ha vuelto a poner sobre la mesa con un mapa que cruza impunidad y libertad de prensa. Merece una lectura despacio, porque su mensaje central es incómodo: el mundo no se está volviendo uniformemente más impune, se está **partiendo en dos**.

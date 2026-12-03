@@ -32,6 +32,7 @@ auditoria_editorial:
   causalidad: 2
   conclusiones: 2
 draft: false
+linea: "orden-internacional"
 ---
 
 La guerra de Ucrania ha dejado de ser una sucesión de ofensivas para convertirse en una prueba de resistencia. Rusia no ha logrado una ruptura operativa; Ucrania no tiene capacidad inmediata para expulsar a las fuerzas rusas. Mientras tanto, se negocia y se bombardea al mismo tiempo.

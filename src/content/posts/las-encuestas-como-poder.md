@@ -15,6 +15,7 @@ resumen:
   - "Una encuesta no es la opinión pública en bruto: es una medición construida (preguntas, muestra, método y decisiones estadísticas)."
   - "A la publicación se añade otra capa: qué dato se elige, qué titular se pone y cómo se interpreta."
   - "Regla proporcional: cada afirmación sobre encuestas debe sostenerse en el diseño, los datos y el alcance real del estudio."
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

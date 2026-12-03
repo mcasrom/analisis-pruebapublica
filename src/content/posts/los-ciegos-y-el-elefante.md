@@ -18,6 +18,7 @@ faq:
     a: "Porque una narrativa puede construirse conectando hechos reales. No necesita inventarlo todo: basta seleccionar datos auténticos y presentarlos como explicación total. El problema deja de ser «¿este dato es verdad?» y pasa a ser «¿qué demuestra este dato?»."
   - q: "¿Qué significa preguntarse «qué parte del animal estoy tocando»?"
     a: "Es una disciplina analítica: situar qué porción del fenómeno representan los datos y limitar a esa porción lo que afirmamos. La incertidumbre no impide conocer; obliga a expresar el grado de certeza con el que hablamos."
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

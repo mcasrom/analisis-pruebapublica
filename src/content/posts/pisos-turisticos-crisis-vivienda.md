@@ -25,6 +25,7 @@ faq:
     a: "El turismo y la vivienda son competencias autonómicas; los ayuntamientos ordenan usos y licencias; la UE armoniza el intercambio de datos. El Tribunal Supremo anuló el registro estatal por invadir competencias autonómicas."
   - q: "¿Qué se puede afirmar con estos datos?"
     a: "Que las viviendas turísticas tensionan precios en zonas concretas, que el déficit de oferta explica la mayor parte del problema y que el reparto de competencias fragmenta la respuesta. No que devolver todos los pisos al alquiler residencial resolvería la crisis."
+linea: "economia-soberania"
 ---
 
 # Pisos turísticos y crisis de vivienda: quién manda sobre el suelo

@@ -25,6 +25,7 @@ faq:
     a: "No. Una circunstancia excepcional puede explicar una conducta. El problema aparece cuando la excepción se invoca para no rendir cuentas o para convertir en virtud lo que antes se condenaba."
   - q: "¿Qué relación tiene esto con el análisis?"
     a: "Que una conclusión no cambia de naturaleza según quién la sostenga. El contexto sirve para explicar los hechos, no para conceder privilegios."
+linea: "metodo-fabulas"
 ---
 
 # La pava, las hormigas y el tribunal de la virtud

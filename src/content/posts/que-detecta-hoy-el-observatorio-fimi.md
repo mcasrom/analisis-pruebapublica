@@ -16,6 +16,7 @@ faq:
   - q: "¿Qué mide y qué no mide el observatorio?"
     a: "Mide forma: quién mueve el mismo contenido, a la vez, y con qué enlaces. No identifica autoría, financiación ni intención, ni confirma que algo sea falso. Señal no es atribución."
 draft: false
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

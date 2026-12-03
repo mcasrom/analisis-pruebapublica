@@ -20,6 +20,7 @@ faq:
     a: "Pueden. Si el premio llega antes que el cambio y sin condicionalidad, lo racional es cobrar y no moverse. Por eso importan la secuencia —primero gestos verificables, después recompensa— y la reversibilidad."
   - q: "¿Cómo leo una sanción o un acuerdo en la prensa?"
     a: "Con tres preguntas: quién paga realmente el coste, qué salida se ofrece a cambio y qué cambio medible se espera en qué plazo. Lo que no responda a eso es relato, no análisis."
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

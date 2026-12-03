@@ -25,6 +25,7 @@ faq:
     a: "No. Mide amplificación observable: varias cuentas repiten lo mismo en una ventana. Puede ser coordinación, eco de prensa o reacción orgánica; atribuir exige pruebas adicionales."
   - q: "¿Qué se puede publicar durante el blackout?"
     a: "Del 24 al 28 de noviembre no se publican ni difunden sondeos del 29N. El 29 se restablece la información y se publican los resultados oficiales cuando corresponda."
+linea: "archivo-29n"
 ---
 
 # La incertidumbre y la forma

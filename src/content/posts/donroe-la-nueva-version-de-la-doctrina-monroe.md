@@ -8,6 +8,7 @@ tags: ["geopolítica", "Estados Unidos", "Doctrina Monroe", "política internaci
 categoria: "análisis"
 image: "/donroe-og.jpg"
 draft: false
+linea: "orden-internacional"
 ---
 
 Hay palabras que nacen como una ocurrencia periodística y terminan convirtiéndose en conceptos políticos.

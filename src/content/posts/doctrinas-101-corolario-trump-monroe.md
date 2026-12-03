@@ -18,6 +18,7 @@ faq:
   - q: "¿Cómo se sabrá si se convierte en doctrina plena?"
     a: "Con tres señales verificables: si el despliegue y el gasto en el Caribe se mantienen tras el próximo ciclo electoral; si el renombrado cartográfico se consolida en documentación oficial permanente o se revierte; y si aparece un segundo episodio de intervención directa en el hemisferio."
 draft: false
+linea: "orden-internacional"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

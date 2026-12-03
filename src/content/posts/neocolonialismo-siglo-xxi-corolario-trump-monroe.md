@@ -8,6 +8,7 @@ tags: ["geopolítica", "Estados Unidos", "Doctrina Monroe", "Venezuela", "neocol
 categoria: "análisis"
 image: "/neocolonialismo-og.jpg"
 draft: false
+linea: "orden-internacional"
 ---
 
 La operación militar de Estados Unidos en Venezuela del 3 de enero de 2026, que culminó con la captura de Nicolás Maduro, no fue un hecho aislado: es el capítulo más reciente de una cronología de injerencia hemisférica que arranca con el colonialismo europeo del siglo XVI, se consolida con la Doctrina Monroe (1823) y su corolario Roosevelt (1904), y encuentra su formulación contemporánea en lo que analistas han denominado el "Corolario Trump-Monroe".

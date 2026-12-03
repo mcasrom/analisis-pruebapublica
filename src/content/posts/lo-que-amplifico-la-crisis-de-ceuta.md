@@ -22,6 +22,7 @@ faq:
     a: "Los datos muestran que la amplificación se dispara a finales de agosto y en septiembre, en la fase de relato político (revisión de la Cámara el 31-ago y plan de choque el 1-sep), no cuando arrancó la crisis el 30 de julio. Es eco posterior de un hecho real, no un pico previo."
   - q: "¿De dónde viene entonces el volumen?"
     a: "Sobre todo de prensa: de 150 enlaces compartidos por ≥2 cuentas, 113 son de medios. El patrón dominante es el eco de una noticia que se comparte mucho, no contenido no-mediático coordinado."
+linea: "frontera-sur-mediterraneo"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

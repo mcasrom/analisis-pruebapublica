@@ -21,6 +21,7 @@ faq:
     a: "No. Fue convocada por CCOO y UGT junto con CGT, CNT, Unión de Actores y Actrices, CO.BAS, la Intersindical y la Confederación de Sindicatos de Inquilinas."
 draft: false
 no_social: true
+linea: "poder-instituciones"
 ---
 
 La afiliación sindical española ronda el **12,5 % de los asalariados**. La cobertura ajustada de la negociación colectiva alcanza el **92,1 %** de quienes tienen derecho a negociar. Las dos cifras son correctas y, sin embargo, no describen lo mismo. La primera mide cuántos trabajadores pagan una cuota. La segunda, cuántos quedan cubiertos por un convenio. Entre ambas hay una distancia que explica buena parte del modelo sindical español.

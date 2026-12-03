@@ -8,6 +8,7 @@ tags: ["geopolítica", "España", "Marruecos", "Argelia", "Sáhara Occidental", 
 categoria: "análisis"
 image: "/tablero-magreb-occidental-og.png"
 draft: false
+linea: "frontera-sur-mediterraneo"
 ---
 
 ## Por qué empezar por los objetivos, no por los hechos

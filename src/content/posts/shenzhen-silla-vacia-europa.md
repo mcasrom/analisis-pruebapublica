@@ -31,6 +31,7 @@ auditoria_editorial:
   conclusiones: 2
 no_social: true
 draft: false
+linea: "seguridad-defensa"
 ---
 
 ## Una ausencia que no es protocolaria

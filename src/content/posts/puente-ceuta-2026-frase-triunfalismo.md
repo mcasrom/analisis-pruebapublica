@@ -10,6 +10,7 @@ image: "/puente-ceuta-triunfalismo-og.png"
 draft: false
 serie: "Ceuta 2026"
 serie_numero: 2
+linea: "frontera-sur-mediterraneo"
 ---
 
 ## El literal

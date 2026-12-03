@@ -21,6 +21,7 @@ resumen:
   - "Una denuncia de fraude puede ser un control legítimo o una forma de preparar el rechazo del resultado."
   - "La diferencia está en el momento, la prueba, el procedimiento y la aceptación de la resolución."
   - "La sospecha viaja más rápido que la prueba; por eso la verificación tiene que ser explícita."
+linea: "poder-instituciones"
 ---
 
 # La ingeniería del descontento

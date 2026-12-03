@@ -22,6 +22,7 @@ faq:
   - q: "¿La autonomía estratégica está lograda?"
     a: "No. SAFE son préstamos, no gasto directo, y el EDIP equivale a cerca del 0,4 % del gasto de defensa de un solo año. La autonomía es un proceso, no un hecho consumado."
 draft: false
+linea: "seguridad-defensa"
 ---
 
 # La «autonomía estratégica» de la UE: ¿doctrina o aspiración?

@@ -24,6 +24,7 @@ faq:
     a: "Es una pregunta de diseño institucional y político: quién propone, cómo se financia la competencia, qué se amplifica y qué formato tiene la papeleta. No hay una respuesta única; hay decisiones que se pueden documentar y comparar."
   - q: "¿Qué se puede verificar?"
     a: "Los criterios de selección interna de cada formación, el coste de presentarse, la financiación, la cobertura mediática y el formato de las listas. Sin esos datos, la queja sobre los candidatos es un malestar, no un análisis."
+linea: "metodo-fabulas"
 ---
 
 # El barquero que nadie quería ser: de dónde salen los candidatos

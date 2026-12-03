@@ -30,6 +30,7 @@ faq:
     a: "No. Obliga a aceptar la legitimidad del resultado y a canalizar la disputa por los procedimientos previstos."
   - q: "¿Una banda alta o una mayoría amplia demuestran legitimidad?"
     a: "No. La legitimidad no se mide por el tamaño de una mayoría ni por una puntuación: se examina con procedimientos, límites y responsabilidad."
+linea: "poder-instituciones"
 ---
 
 # Ganar, gobernar y aceptar perder

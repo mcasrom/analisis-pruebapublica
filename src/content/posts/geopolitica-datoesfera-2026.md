@@ -18,6 +18,7 @@ faq:
     a: "No, la amplía. Los centros de datos necesitan energía, las redes necesitan cables y satélites, los chips necesitan fábricas. Lo digital sigue teniendo geografía, solo que más compleja."
   - q: "¿Toda concentración digital es una operación de influencia?"
     a: "No. Que exista una infraestructura o una concentración empresarial no demuestra intención geopolítica. Como en mi observatorio: una señal merece investigación, una hipótesis necesita evidencia."
+linea: "economia-soberania"
 ---
 
 > **Geopolítica 101 (11).** Entregas relacionadas: [qué es la geopolítica](/posts/que-es-la-geopolitica/) · [cables submarinos](/posts/geopolitica-cables-2026/) · [inteligencia artificial](/posts/geopolitica-ia-2026/) · [espacio](/posts/geopolitica-espacio-2026/) · serie completa en la etiqueta [geopolítica 101](/tags/geopolitica-101/).

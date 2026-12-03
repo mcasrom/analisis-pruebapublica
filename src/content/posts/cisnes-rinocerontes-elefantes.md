@@ -21,6 +21,7 @@ faq:
     a: "No. Es una metáfora sobre la evitación colectiva. No tiene el mismo estatus analítico que el cisne negro o el rinoceronte gris."
 draft: false
 no_social: true
+linea: "metodo-fabulas"
 ---
 
 La historia de las relaciones internacionales está llena de crisis que sorprendieron, riesgos que se vieron venir durante años y problemas evidentes que nadie quiso afrontar. Los Estados tienen servicios de inteligencia, centros de análisis y toneladas de información. Aun así, fallan.

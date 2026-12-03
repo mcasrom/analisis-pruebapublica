@@ -31,6 +31,7 @@ auditoria_editorial:
   causalidad: 2
   conclusiones: 2
 draft: true
+linea: "seguridad-defensa"
 ---
 
 La OTAN tiene una fórmula sencilla en apariencia: un ataque armado contra un aliado será considerado un ataque contra todos. Su aplicación es mucho más compleja.

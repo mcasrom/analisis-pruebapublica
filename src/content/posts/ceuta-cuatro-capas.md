@@ -20,6 +20,7 @@ faq:
   - q: "¿Se puede afirmar que Marruecos actuó con una intención concreta?"
     a: "No con este archivo. Se documentan actuaciones y declaraciones; la intención exige evidencia adicional y no se infiere por el resultado."
 draft: false
+linea: "frontera-sur-mediterraneo"
 ---
 
 Ceuta suele aparecer en los mapas como un pequeño recuadro en una esquina de la península. Esa convención gráfica dice poco sobre lo que la ciudad es: un territorio español en la costa norteafricana, una frontera exterior de la Unión Europea y un punto donde se cruzan rutas marítimas, políticas y económicas.

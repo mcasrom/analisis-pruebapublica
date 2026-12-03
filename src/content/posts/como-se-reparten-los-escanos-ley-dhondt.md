@@ -20,6 +20,7 @@ faq:
     a: "Sí. El umbral se calcula sobre votos válidos, y el voto en blanco es válido, aunque no se atribuya a ninguna candidatura."
   - q: "¿Superar el 3 % garantiza un escaño?"
     a: "No. Es una condición para entrar en el reparto, no una garantía: en circunscripciones pequeñas puede no alcanzar para obtener diputado."
+linea: "poder-instituciones"
 ---
 
 Los 350 escaños del Congreso **no se reparten en una sola bolsa nacional**. Se reparten circunscripción a circunscripción —50 provincias, Ceuta y Melilla—, y esa es la clave para entender casi todo lo que sorprende de un resultado electoral. También es la razón por la que una cifra nacional no se puede convertir directamente en escaños sin mirar el territorio.

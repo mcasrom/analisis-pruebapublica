@@ -15,6 +15,7 @@ faq:
     a: "En 2025, por primera vez desde 1994, según la serie que analiza el post desde 1977."
   - q: "¿Qué fuentes usa el análisis del gasto en defensa?"
     a: "La serie se basa en datos de SIPRI y de la OTAN sobre gasto en defensa como porcentaje del PIB."
+linea: "seguridad-defensa"
 ---
 
 ## 1977–2025: casi medio siglo de política de defensa en una gráfica

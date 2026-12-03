@@ -1,0 +1,71 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+import { LINEAS } from '../../lineas';
+
+const posts = (await getCollection('posts')).filter((p) => !p.data.draft);
+const porLinea = LINEAS.map((linea) => ({
+  linea,
+  posts: posts
+    .filter((p) => p.data.linea === linea.slug)
+    .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()),
+}));
+const activas = porLinea.filter((x) => x.linea.tipo !== 'archivo');
+const archivo = porLinea.find((x) => x.linea.tipo === 'archivo');
+---
+
+<Layout title="Líneas editoriales · Análisis" url="/lineas/">
+  <p class="text-sm uppercase tracking-widest text-slate-500 dark:text-slate-400">Arquitectura editorial</p>
+  <h1 class="mt-2 font-serif text-4xl font-bold text-slate-900 dark:text-white">Líneas</h1>
+  <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-400">
+    Seis líneas permanentes y un archivo electoral. Sirven para entrar por un problema,
+    no por una etiqueta suelta.
+  </p>
+  <p class="mt-4">
+    <a href="/investigaciones/" class="inline-flex rounded-full bg-accent-600 px-5 py-2 text-sm font-semibold text-white transition hover:bg-accent-700 dark:hover:bg-accent-500">
+      Ver las tres investigaciones tractoras →
+    </a>
+  </p>
+
+  <div class="mt-8 grid gap-5 md:grid-cols-2">
+    {activas.map(({ linea, posts: items }) => (
+      <section class="rounded-2xl border border-slate-200 p-6 dark:border-slate-700">
+        <div class="flex items-baseline justify-between gap-3">
+          <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white">
+            <a href={`/lineas/${linea.slug}/`} class="hover:text-accent-600 dark:hover:text-accent-400">{linea.nombre}</a>
+          </h2>
+          <span class="shrink-0 text-sm text-slate-400">{items.length}</span>
+        </div>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">{linea.resumen}</p>
+        <ul class="mt-4 space-y-2">
+          {items.slice(0, 3).map((p) => (
+            <li class="text-sm">
+              <a href={`/posts/${p.slug}`} class="text-slate-700 hover:text-accent-600 dark:text-slate-200 dark:hover:text-accent-400">{p.data.title}</a>
+            </li>
+          ))}
+        </ul>
+        <a href={`/lineas/${linea.slug}/`} class="mt-5 inline-flex text-sm font-semibold text-accent-700 hover:underline dark:text-accent-400">
+          Ver los {items.length} artículos →
+        </a>
+      </section>
+    ))}
+  </div>
+
+  {archivo && (
+    <section class="mt-8 rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-6 dark:border-slate-700 dark:bg-slate-900/40">
+      <p class="text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">Archivo</p>
+      <h2 class="mt-1 font-serif text-2xl font-bold text-slate-900 dark:text-white">
+        <a href={`/lineas/${archivo.linea.slug}/`} class="hover:text-accent-600 dark:hover:text-accent-400">{archivo.linea.nombre}</a>
+      </h2>
+      <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">{archivo.linea.resumen}</p>
+      <a href={`/lineas/${archivo.linea.slug}/`} class="mt-4 inline-flex text-sm font-semibold text-accent-700 hover:underline dark:text-accent-400">
+        Abrir el archivo ({archivo.posts.length}) →
+      </a>
+    </section>
+  )}
+
+  <p class="mt-8 text-sm text-slate-500 dark:text-slate-400">
+    Las series siguen disponibles en <a href="/temas" class="hover:text-accent-600 dark:hover:text-accent-400">Temas</a>.
+    El criterio de fuentes y límites está en <a href="/como-se-construyen/" class="hover:text-accent-600 dark:hover:text-accent-400">Cómo se construyen los análisis</a>.
+  </p>
+</Layout>

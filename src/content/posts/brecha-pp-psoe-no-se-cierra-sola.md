@@ -25,6 +25,7 @@ serie: "Pulso electoral"
 serie_numero: 1
 draft: false
 no_social: false
+linea: "archivo-29n"
 ---
 
 La distancia entre PP y PSOE no sigue una línea recta. En las últimas semanas se estrechó, después volvió a abrirse. Los datos permiten poner fecha al movimiento y comprobar si es robusto. No permiten decir que un acontecimiento concreto lo haya causado.

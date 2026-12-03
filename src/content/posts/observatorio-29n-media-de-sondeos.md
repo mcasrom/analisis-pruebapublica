@@ -23,6 +23,7 @@ faq:
     a: "Porque la media es nacional y el reparto es provincial. Sin encuestas por circunscripción no se puede estimar un reparto real; una simulación nacional de D'Hondt sería un artefacto."
   - q: "¿Qué pasa durante el blackout electoral?"
     a: "Del 24 al 28 de noviembre no se publican ni difunden sondeos. El agregado se retira y se conserva la última foto válida; la web lo indica."
+linea: "archivo-29n"
 ---
 
 Durante una campaña se habla mucho de encuestas y poco de quién puede votar, cuánta gente participa y cómo se traduce el voto en escaños. He construido el [observatorio electoral del 29N](https://elecciones29n.pruebapublica.com/) para reunir esas cuatro capas con una regla sencilla: **dato oficial cuando existe, estimación cuando toca y ninguna conclusión que el dato no sostenga**.

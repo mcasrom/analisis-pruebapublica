@@ -32,6 +32,7 @@ auditoria_editorial:
   causalidad: 2
   conclusiones: 2
 draft: false
+linea: "metodo-fabulas"
 ---
 
 He publicado **Atlas Zona Gris**, un observatorio documental de incidentes en infraestructuras y servicios esenciales. La primera captura contiene **23 acontecimientos**, **9 categorías**, **12 documentados**, **11 pendientes** y **0 confirmados**. No es un sistema de alerta temprana ni un atribuidor automático. Es un registro con fecha, lugar, estado y fuente.

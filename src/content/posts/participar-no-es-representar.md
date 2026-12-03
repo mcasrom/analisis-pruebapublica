@@ -29,6 +29,7 @@ auditoria_editorial:
   conclusiones: 2
 no_social: true
 draft: false
+linea: "poder-instituciones"
 ---
 
 *La participación electoral no tiene un efecto automático sobre el resultado. En España, el tamaño de las circunscripciones, la distribución territorial del electorado y la concentración del voto condicionan cómo se transforman las preferencias políticas en representación parlamentaria.*

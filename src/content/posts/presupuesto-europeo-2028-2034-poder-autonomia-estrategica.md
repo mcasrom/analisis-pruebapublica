@@ -23,6 +23,7 @@ faq:
     a: "Son los recursos para defensa, energía, tecnología y cadenas de suministro. La propuesta de la Comisión incluye 409.000 millones para el Fondo de Competitividad y 131.000 millones para defensa, seguridad y espacio. Sin financiación, la autonomía es una aspiración."
   - q: "¿España gana o pierde con este presupuesto?"
     a: "Depende del reparto definitivo. Como beneficiaria de cohesión y agricultura tiene interés en mantener financiación; como economía abierta, también lo tiene en una UE con capacidad tecnológica e industrial. El saldo no se mide solo por lo que recibe."
+linea: "economia-soberania"
 ---
 
 # El presupuesto de Europa es una batalla por el poder: quién gana y quién paga entre 2028 y 2034

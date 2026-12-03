@@ -8,6 +8,7 @@ tags: ["geopolítica", "España", "Marruecos", "Argelia", "Sáhara Occidental", 
 categoria: "análisis"
 image: "/mapadeintereses-og.jpg"
 draft: false
+linea: "frontera-sur-mediterraneo"
 ---
 
 ## Ocho actores, un mismo tablero

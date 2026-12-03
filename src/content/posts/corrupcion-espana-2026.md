@@ -8,6 +8,7 @@ tags: ["corrupción", "España", "geopolítica", "UE", "transparencia", "integri
 categoria: "análisis"
 image: "/corrupcion-espana-cpi-2025-og.jpg"
 draft: false
+linea: "poder-instituciones"
 ---
 
 La corrupción no es solo un defecto moral: es una estructura de poder. Distorsiona mercados, erosiona la legitimidad democrática y redefine alianzas. Por eso cabe leerla como lo que es en el sistema internacional: un [vector geopolítico](/posts/que-es-la-geopolitica/), de los que premian o castigan la proyección exterior de un Estado.

@@ -31,6 +31,7 @@ auditoria_editorial:
   conclusiones: 2
 draft: false
 no_social: true
+linea: "economia-soberania"
 ---
 
 ![Ilustración editorial: un centro de datos conectado a una red eléctrica y a nodos internacionales de comunicación.](/la-frontera-del-silicio-hero.png)

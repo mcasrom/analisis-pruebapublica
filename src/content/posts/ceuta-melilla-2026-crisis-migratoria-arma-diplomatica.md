@@ -10,6 +10,7 @@ image: "/ceuta-melilla-2026-og.png"
 draft: false
 serie: "Ceuta 2026"
 serie_numero: 4
+linea: "frontera-sur-mediterraneo"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

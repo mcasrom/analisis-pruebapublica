@@ -23,6 +23,7 @@ faq:
     a: "Representa un daño concreto que cambia el marco de la protesta. La fábula no dice que toda manifestación acabe en violencia; dice que una acción puede redefinir cómo se lee una multitud."
   - q: "¿Qué se puede concluir?"
     a: "Que motivo, convocatoria, daño y prueba son planos distintos. Confundirlos produce culpables fáciles, pero no una explicación."
+linea: "metodo-fabulas"
 ---
 
 # El bosque, las máscaras y quienes encendían las hogueras

@@ -1,0 +1,96 @@
+---
+import Layout from '../layouts/Layout.astro';
+const SITE = 'https://analisis.pruebapublica.com';
+const url = `${SITE}/como-se-construyen/`;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Cómo se construyen los análisis',
+  url,
+  isPartOf: { '@type': 'Blog', name: 'Análisis', url: SITE },
+  inLanguage: 'es',
+};
+---
+
+<Layout title="Cómo se construyen los análisis · Análisis" description="Método editorial: fuentes, separación entre hecho e interpretación, uso de IA, correcciones y límites." url="/como-se-construyen/">
+  <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c').replace(/>/g, '\\u003e')} slot="head" />
+
+  <p class="text-sm uppercase tracking-widest text-slate-500 dark:text-slate-400">Método editorial</p>
+  <h1 class="mt-2 font-serif text-4xl font-bold text-slate-900 dark:text-white">Cómo se construyen los análisis</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-600 dark:text-slate-300">
+    No todo lo que se publica tiene el mismo grado de certeza. Esta página explica cómo separo
+    lo documentado, lo declarado, la interpretación y lo que queda pendiente.
+  </p>
+
+  <div class="prose-editorial mt-8 max-w-3xl">
+    <h2>Cuatro niveles, no uno</h2>
+    <p>En cada análisis intento distinguir:</p>
+    <ul>
+      <li><strong>Hecho documentado:</strong> existe un documento, un registro o una fuente primaria identificable.</li>
+      <li><strong>Declaración de un actor:</strong> lo dice un gobierno, una institución o una parte interesada; no equivale a hecho probado.</li>
+      <li><strong>Interpretación:</strong> es mi lectura del material. Puede ser discutible y debe poder rebatirse.</li>
+      <li><strong>Límite:</strong> lo que no consta, lo que no se puede confirmar o lo que exigiría evidencia que no tengo.</li>
+    </ul>
+    <p>
+      Cuando no hay fuente primaria, se dice. No se rellena el hueco con una afirmación más rotunda.
+    </p>
+
+    <h2>Jerarquía de fuentes</h2>
+    <p>La prioridad no es la misma para todos los temas:</p>
+    <ol>
+      <li>Documentos oficiales: ONU, OTAN, UE, gobiernos, BOE, legislación y registros públicos.</li>
+      <li>Investigación especializada: institutos, universidades y centros de estudio con método explícito.</li>
+      <li>OSINT documentado: imágenes verificables, bases de datos, registros y trazas con fecha.</li>
+      <li>Prensa internacional con estándares de verificación, para localizar y contrastar acontecimientos.</li>
+      <li>Analistas identificados, separando su opinión de la evidencia que aportan.</li>
+    </ol>
+    <p>
+      La prensa sirve para descubrir un acontecimiento; no siempre basta para fundamentar una
+      conclusión estratégica. Una fuente repetida no es una confirmación independiente.
+    </p>
+
+    <h2>Qué no se atribuye</h2>
+    <p>
+      No convierto una coincidencia en coordinación, ni una publicación en una operación, ni una
+      capacidad en una intención. En seguridad y geopolítica distingo entre:
+    </p>
+    <ul>
+      <li>intención declarada;</li>
+      <li>capacidad observada;</li>
+      <li>conducta documentada;</li>
+      <li>hipótesis analítica.</li>
+    </ul>
+    <p>
+      La atribución exige evidencia adicional. Cuando no la hay, el análisis se queda en el nivel
+      anterior y lo dice.
+    </p>
+
+    <h2>Uso de IA</h2>
+    <p>
+      Uso herramientas de IA para documentación, contraste, edición y programación. No delego en
+      ellas la conclusión ni la responsabilidad editorial. Los datos y las citas se verifican
+      antes de publicar; si algo no se puede verificar, se marca como pendiente.
+    </p>
+
+    <h2>Correcciones</h2>
+    <p>
+      Si un dato es erróneo, se corrige y se deja rastro. La página de
+      <a href="/correcciones/">correcciones</a> recoge el criterio. Un análisis no se defiende
+      por haber sido publicado: se defiende por lo que resiste.
+    </p>
+
+    <h2>Qué no es este blog</h2>
+    <p>
+      No es un medio de noticias, no es un servicio de verificación y no emite veredictos sobre
+      inocencia, autoría o intención. Es análisis documental y geopolítico con límites explícitos.
+    </p>
+  </div>
+
+  <div class="mt-8 rounded-2xl border border-slate-200 p-6 dark:border-slate-700">
+    <p class="text-sm text-slate-600 dark:text-slate-300">
+      Puedes entrar por líneas temáticas en <a href="/lineas" class="font-semibold text-accent-700 hover:underline dark:text-accent-400">Líneas</a>,
+      por series en <a href="/temas" class="font-semibold text-accent-700 hover:underline dark:text-accent-400">Temas</a>
+      o revisar el <a href="/sobre" class="font-semibold text-accent-700 hover:underline dark:text-accent-400">proyecto</a>.
+    </p>
+  </div>
+</Layout>

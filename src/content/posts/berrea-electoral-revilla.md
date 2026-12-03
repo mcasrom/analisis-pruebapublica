@@ -21,6 +21,7 @@ resumen:
   - "La metáfora de la berrea describe bien la temporalidad y el exhibicionismo de la campaña."
   - "Falla al presentar como natural y simétrica una competición con recursos muy desiguales."
   - "El marco útil separa ritual, recursos, estrategia e instituciones."
+linea: "poder-instituciones"
 ---
 
 # La berrea electoral

@@ -8,6 +8,7 @@ tags: ["geopolítica", "Estados Unidos", "Trump", "Destino Manifiesto", "cartogr
 categoria: "análisis"
 image: "/expansionismo-trumpista-og.jpg"
 draft: false
+linea: "orden-internacional"
 ---
 
 Un mapa no es un retrato neutral del mundo: también es una **declaración de intenciones**. Cuando una superpotencia dibuja sobre un mapa a sus vecinos teñidos con su bandera, redefine —aunque solo sea en el terreno simbólico— quién se arroga qué territorio. Entre enero de 2025 y septiembre de 2026, la Administración Trump ha convertido ese gesto en una práctica recurrente: renombrar accidentes geográficos, compartir imágenes generadas por IA de una "Gran América" y flirtear con nombres como "New America" para un estado existente.

@@ -22,6 +22,7 @@ faq:
     a: "No. Es un ensayo de opinión: plantea una tesis y un test, no acusa a ninguna persona ni a ningún Gobierno. Los hechos citados llevan su fuente; la interpretación es del autor."
   - q: "¿Por qué comparar Ceuta con la DANA si son casos distintos?"
     a: "Precisamente porque son distintos —una crisis de frontera bajo el Gobierno central y una catástrofe bajo un Gobierno autonómico de otro signo— y aun así aparece el mismo patrón: competencias repartidas, pregunta por el responsable convertida en disputa, rendición de cuentas aplazada. Sin equiparar los casos."
+linea: "poder-instituciones"
 ---
 
 > **Serie Dereliction of Duty · Parte VI** · [I — La lealtad que bunkeriza](/posts/dereliction-of-duty-lealtad-bunkeriza-moncloa/) · [II — Lo que la Constitución exigía](/posts/dereliction-of-duty-ii-lo-que-la-constitucion-exigia/) · [III — La trampa del storytelling](/posts/dereliction-of-duty-iii-la-trampa-del-storytelling/) · [IV — El control parlamentario](/posts/dereliction-of-duty-iv-el-control-parlamentario/) · [V — La política doméstica](/posts/dereliction-of-duty-v-politica-domestica-estrategia/)

@@ -21,6 +21,7 @@ faq:
     a: "No. Los cuatro grupos con sincronía entre cuentas distintas son señal que merece revisión, no coordinación confirmada ni atribución de autoría, financiación o intención. Una banda alta mide amplificación, no prueba de campaña."
   - q: "¿Puedo verificar estas cifras?"
     a: "Sí. Todas salen de la API pública read-only y son reproducibles; el método, los límites y las bandas están publicados. Los identificadores de grupo no son estables entre ciclos: para seguir un caso se usa el enlace /c/… (linaje)."
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 >

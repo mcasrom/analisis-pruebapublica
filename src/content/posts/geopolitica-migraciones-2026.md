@@ -8,6 +8,7 @@ tags: ["geopolítica", "migraciones", "fronteras", "Ceuta", "Marruecos", "UE", "
 categoria: "análisis"
 image: "/geopolitica-migraciones-og.jpg"
 draft: false
+linea: "frontera-sur-mediterraneo"
 ---
 
 > **Serie Geopolítica de las fronteras.** Esta nueva serie mira las fronteras como instrumento de poder. Esta primera entrega arranca con el elemento que las mueve —los flujos humanos— para terminar, al final, en el caso que ya he documentado en este blog: la crisis de Ceuta de 2026. La segunda entrega profundizará en las fronteras mismas: cómo se dibujan, por qué se cierran y qué significa «guardián de frontera».

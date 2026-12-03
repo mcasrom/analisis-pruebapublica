@@ -26,6 +26,7 @@ faq:
     a: "Que hay al menos 4 sondeos, 2 casas y el último es reciente. En este corte hay 8 sondeos, 6 casas y el último es del 26/10. Es un control de calidad, no una garantía de acierto."
   - q: "¿Puedo citar la media como resultado electoral?"
     a: "No. Cítala como «media de sondeos publicados» e incluye fecha, número de sondeos y rango. El 29N se decide en las urnas, no en esta tabla."
+linea: "archivo-29n"
 ---
 
 # La media del 29N no es el resultado: cómo leer el rango y la robustez

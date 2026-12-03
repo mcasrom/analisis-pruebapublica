@@ -21,6 +21,7 @@ faq:
     a: "No. Es una media de sondeos publicados con un rango mínimo–máximo. El rango no es un intervalo de confianza ni una predicción de escaños."
   - q: "¿La veda favorece a algún partido?"
     a: "No puede afirmarse que fabrique un ganador. Sí altera la información disponible y los incentivos de los actores con capacidad de seguir midiendo."
+linea: "archivo-29n"
 ---
 
 Cada vez que una convocatoria entra en su semana decisiva, el espacio público español repite un ritual: los sondeos dejan de publicarse. En la recta final hacia el **29N**, la prohibición empieza a las **00:00 del martes 24 de noviembre** y se extiende hasta el día de la votación. Durante cinco días, los medios y proyectos editoriales sujetos a la jurisdicción española no pueden publicar, difundir ni reproducir encuestas de intención de voto.

@@ -18,6 +18,7 @@ auditoria_editorial:
   contraste: 1
   causalidad: 1
   conclusiones: 2
+linea: "economia-soberania"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

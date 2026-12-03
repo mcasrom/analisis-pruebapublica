@@ -21,6 +21,7 @@ faq:
     a: "No. Esta semana no hay ningún grupo con sincronía entre cuentas respaldada, el único grupo en banda crítica tiene explicación benigna (amplificación sostenida de reporte de incidente) y no hay atribución de autoría, financiación o intención. Señal no es atribución."
   - q: "¿Qué cambió esta semana en el observatorio?"
     a: "El pipeline trabaja con ventana de 60 días (las señales viejas caducan) y el contraste con verificadores suma 274 cruces. Ambos cambios están documentados en el método."
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

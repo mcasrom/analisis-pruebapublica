@@ -20,6 +20,7 @@ faq:
     a: "No. Mide intención declarada en un momento y con una muestra concreta. No incorpora la campaña, la abstención ni el efecto de las circunscripciones."
   - q: "¿Cambiar de partido es cambiar de ideología?"
     a: "No necesariamente. Un elector puede moverse dentro de un espacio ideológico próximo porque otra formación representa mejor sus prioridades o porque han cambiado sus circunstancias."
+linea: "poder-instituciones"
 ---
 
 # La fidelidad del voto

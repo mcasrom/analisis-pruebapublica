@@ -20,6 +20,7 @@ faq:
   - q: "¿Cómo se aplica esto a la geopolítica?"
     a: "Un Estado no puede basar su seguridad solo en la virtud de sus dirigentes: un aliado o un gobierno cambian, y una promesa puede desaparecer con unas elecciones. La fortaleza real está en lo que sobrevive al cambio."
 draft: false
+linea: "metodo-fabulas"
 ---
 
 # El rey que no sabía mandar y el hombre que sabía demasiado

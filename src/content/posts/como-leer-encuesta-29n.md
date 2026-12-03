@@ -27,6 +27,7 @@ faq:
     a: "No. Es una media de los sondeos publicados en 14 días, con rango y salud de la muestra. No estima el resultado ni reparte escaños."
   - q: "¿Qué pasa del 24 al 28 de noviembre?"
     a: "La LOREG prohíbe publicar, difundir o reproducir encuestas en los cinco días anteriores a la votación. La guía puede leerse, pero no se promociona con datos de sondeos en esa ventana."
+linea: "archivo-29n"
 ---
 
 Cada campaña trae el mismo titular con un adjetivo distinto: «se dispara», «se hunde», «empate técnico». Detrás casi siempre hay una encuesta, pero no siempre la misma clase de cifra. Esta pieza no analiza un sondeo concreto: usa los datos publicados por el [observatorio del 29N](https://elecciones29n.pruebapublica.com/) para mostrar por qué dos titulares pueden ser ciertos a la vez.

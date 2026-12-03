@@ -23,6 +23,7 @@ faq:
     a: "No. Documenta instrumentos y operaciones; no mide por sí solo el efecto electoral. Esa es una capa distinta y casi nunca está cerrada con evidencia pública."
   - q: "¿Por qué no incluye Matryoshka / Operation Overload?"
     a: "Porque no he podido contrastarla con una fuente primaria suficiente. Se menciona como caso no verificado y queda fuera de la tabla y de las conclusiones."
+linea: "seguridad-defensa"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

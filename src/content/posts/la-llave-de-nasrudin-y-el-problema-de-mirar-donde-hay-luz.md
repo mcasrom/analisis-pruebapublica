@@ -18,6 +18,7 @@ faq:
   - q: "¿Una señal de coordinación demuestra una campaña?"
     a: "No. Una señal no identifica al actor, una concentración no demuestra coordinación y una coincidencia temática no demuestra una campaña; cada salto exige evidencia adicional."
 draft: false
+linea: "metodo-fabulas"
 ---
 
 # La llave de Nasrudín y el problema de mirar donde hay luz

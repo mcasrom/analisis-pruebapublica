@@ -21,6 +21,7 @@ faq:
     a: "No necesariamente. En el ejemplo del artículo, D'Hondt, Sainte-Laguë y la cuota Droop producen el mismo reparto con ocho escaños. El tamaño de la circunscripción pesa mucho."
   - q: "¿Una circunscripción nacional única sería posible sin reformar la Constitución?"
     a: "No. El artículo 68.2 fija la provincia como circunscripción; sustituirla por una circunscripción nacional exigiría una reforma constitucional."
+linea: "poder-instituciones"
 ---
 
 *Parte II de [Cómo se reparten los 350 escaños: la ley D'Hondt paso a paso](/posts/como-se-reparten-los-escanos-ley-dhondt/).*

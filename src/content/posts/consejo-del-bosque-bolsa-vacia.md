@@ -21,6 +21,7 @@ faq:
     a: "Quién fija las prioridades, quién recibe los recursos, quién contribuye a pagarlos, qué queda relegado y quién responde cuando las promesas no se cumplen. Las decisiones de gasto muestran una dimensión del poder que el discurso suele disimular."
   - q: "¿Sirve esto para leer un presupuesto público real?"
     a: "Como lista de comprobación, sí: ante cualquier partida, pregunta qué problema resuelve, cuánto cuesta, quién la paga, qué se deja de hacer para financiarla y cómo se medirá el resultado. Sin métrica ni plazo, una promesa no es verificable."
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

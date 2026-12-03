@@ -18,6 +18,7 @@ faq:
   - q: "¿Por qué la serie analiza doctrinas de Estado y no perfiles de líderes?"
     a: "Porque la intención de una persona no es verificable —solo se puede especular con ella—, mientras que un acto institucional documentado sí lo es. Y porque las doctrinas de Estado sobreviven a los cambios de gobierno; las personas, no. Analizar la estructura permite examinar a Washington, Moscú, Pekín y Bruselas con la misma vara."
 draft: false
+linea: "orden-internacional"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

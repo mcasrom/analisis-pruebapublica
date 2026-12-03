@@ -8,6 +8,7 @@ tags: ["geopolítica", "migraciones", "guerra híbrida", "Ceuta", "Marruecos", "
 categoria: "análisis"
 image: "/migracion-guerra-hibrida-og.jpg"
 draft: false
+linea: "frontera-sur-mediterraneo"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

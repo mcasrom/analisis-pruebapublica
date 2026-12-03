@@ -30,6 +30,7 @@ auditoria_editorial:
   contraste: 2
   causalidad: 2
   conclusiones: 2
+linea: "poder-instituciones"
 ---
 
 # Blocus: de una marca digital a una prueba territorial

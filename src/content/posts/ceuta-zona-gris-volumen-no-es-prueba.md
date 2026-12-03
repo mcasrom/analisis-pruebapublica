@@ -27,6 +27,7 @@ serie_numero: 7
 draft: false
 og_text: "Ceuta: 339 señales · 5.458 de contexto · 6 URLs compartidas"
 hashtags: "#Ceuta #Marruecos #ZonaGris #GuerraHíbrida #Desinformación #OSINT #Geopolítica"
+linea: "frontera-sur-mediterraneo"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

@@ -21,6 +21,7 @@ faq:
     a: "De la Cámara de Comercio de Ceuta: 33,04 M€ certificados el 31 de agosto de 2026, con datos de facturación de 302 empresas. La propia Cámara las considera un mínimo."
   - q: "¿El artículo atribuye la crisis a alguien?"
     a: "No. La lectura geopolítica es una hipótesis sobre incentivos y costes; no atribuye autoría. Los datos van con fuente y la interpretación se marca como tal."
+linea: "frontera-sur-mediterraneo"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

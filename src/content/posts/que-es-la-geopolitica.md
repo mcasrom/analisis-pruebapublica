@@ -28,6 +28,7 @@ auditoria_editorial:
   contraste: 1
   causalidad: 1
   conclusiones: 2
+linea: "orden-internacional"
 ---
 
 > **Serie Geopolítica 101**. Esta es la primera entrega de una serie de fundamentos: qué es la geopolítica, cómo se leyeron los imperios, cómo se lee hoy el mapa de los recursos, la infraestructura y la tecnología. Cada entrega termina enlazando con casos concretos ya publicados en este blog.

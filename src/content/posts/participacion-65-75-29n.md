@@ -20,6 +20,7 @@ faq:
     a: "No. Los votos se transforman en escaños por circunscripción y con D'Hondt; no hay una regla proporcional automática."
   - q: "¿Este texto es un pronóstico del 29N?"
     a: "No. Los escenarios son aritmética sobre el censo; no estiman participación ni intención de voto."
+linea: "archivo-29n"
 ---
 
 **La participación no decide sola.** Pasar del 65 % al 75 % cambia el tamaño de la decisión, pero no su dirección. Este texto separa tres cosas que suelen confundirse: cuántos votan, cómo se distribuyen y cómo se convierten en escaños.

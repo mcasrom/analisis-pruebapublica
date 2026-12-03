@@ -12,6 +12,7 @@ tags: ["geopolítica", "aranceles", "comercio", "economía política", "Estados 
 categoria: "análisis"
 image: "/aranceles-quien-paga-og.jpg"
 draft: false
+linea: "economia-soberania"
 ---
 
 > **Complemento.** Este análisis acompaña a *[La geopolítica de los aranceles: comercio, coerción e interdependencia](/posts/geopolitica-aranceles-2026/)*, que reconstruye la **parte jurídica** (Secciones 232, 301, 338 y 122, y el fallo del Tribunal Supremo). Aquí el foco es la **economía política**: quién paga de verdad el arancel, quién gana y por qué la historia larga importa.

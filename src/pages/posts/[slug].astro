@@ -7,6 +7,8 @@ import CommentForm from '../../components/CommentForm.astro';
 import CommentList from '../../components/CommentList.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
 import TelegramCta from '../../components/TelegramCta.astro';
+import { LINEAS } from '../../lineas';
+import { INVESTIGACIONES } from '../../investigaciones';
 import { getCollection } from 'astro:content';
 import { getLikes } from '../../lib/db';
 import { readingTimeLabel } from '../../lib/readingTime';
@@ -37,9 +39,34 @@ const relacionados = todos
   .filter((x) => x.comunes > 0 && x.p.slug !== (siguiente && siguiente.slug))
   .sort((a, b) => b.comunes - a.comunes || b.p.data.pubDate.valueOf() - a.p.data.pubDate.valueOf());
 const relacionado = relacionados.length ? relacionados[0].p : null;
-// "Sigue leyendo": hasta 4 (el siguiente por fecha + los más relacionados por tags).
+
+// Lecturas de continuación elegidas por tema: evitan que "Sigue leyendo"
+// caiga solo en el post más reciente. Si falta el slug, se usa el fallback.
+const lecturasCuradas: Record<string, string[]> = {
+  'observatorio-29n-media-de-sondeos': ['como-leer-encuesta-29n', '29n-como-leer-media-robustez', 'silencio-sondeos-29n', 'participacion-65-75-29n'],
+  'participar-no-es-representar': ['voto-util-opcion-menos-mala', 'voto-sin-escanio-2023', 'como-se-reparten-los-escanos-ley-dhondt', 'participacion-65-75-29n'],
+  'cis-diferencial-29n': ['como-leer-encuesta-29n', 'factor-urna-29n', 'observatorio-29n-media-de-sondeos', 'blackout-fronteras-20261130'],
+  'marruecos-2026-cinco-tableros': ['ceuta-cuatro-capas', 'frontera-sur-2026', 'ceuta-factura-2026', 'lo-que-amplifico-la-crisis-de-ceuta'],
+  'multialineamiento': ['orden-mundial-no-es-g3-estable', 'shenzhen-tres-potencias-tres-intereses', 'zona-gris-guerra-hibrida-injerencia-extranjera', 'shenzhen-silla-vacia-europa'],
+  'factor-urna-29n': ['como-leer-encuesta-29n', 'cis-diferencial-29n', 'silencio-sondeos-29n', 'blackout-fronteras-20261130'],
+  'ceuta-cuatro-capas': ['ceuta-factura-2026', 'marruecos-2026-cinco-tableros', 'frontera-sur-2026', 'lo-que-amplifico-la-crisis-de-ceuta'],
+  'silencio-sondeos-29n': ['observatorio-29n-media-de-sondeos', 'como-leer-encuesta-29n', 'cis-diferencial-29n', '29n-como-leer-media-robustez'],
+  'blackout-fronteras-20261130': ['como-leer-encuesta-29n', 'observatorio-29n-media-de-sondeos', '29n-como-leer-media-robustez', 'cis-diferencial-29n'],
+  'voto-sin-escanio-2023': ['como-se-reparten-los-escanos-ley-dhondt', 'voto-util-opcion-menos-mala', 'participar-no-es-representar', 'por-que-votamos-con-dhondt'],
+  'como-se-reparten-los-escanos-ley-dhondt': ['voto-sin-escanio-2023', 'por-que-votamos-con-dhondt', 'participar-no-es-representar', 'participacion-65-75-29n'],
+  'voto-util-opcion-menos-mala': ['participar-no-es-representar', 'voto-sin-escanio-2023', 'como-se-reparten-los-escanos-ley-dhondt', 'por-que-votamos-con-dhondt'],
+  'orden-mundial-no-es-g3-estable': ['multialineamiento', 'shenzhen-tres-potencias-tres-intereses', 'zona-gris-guerra-hibrida-injerencia-extranjera'],
+};
+const porSlug = new Map(todos.map((p) => [p.slug, p]));
+// "Sigue leyendo": hasta 4 (curadas del tema + siguiente por fecha + tags).
 const seguirLeyendo: typeof todos = [];
-if (siguiente) seguirLeyendo.push(siguiente);
+for (const slug of lecturasCuradas[post.slug] ?? []) {
+  const p = porSlug.get(slug);
+  if (p && p.slug !== post.slug && !seguirLeyendo.some((x) => x.slug === p.slug)) seguirLeyendo.push(p);
+}
+if (seguirLeyendo.length < 4 && siguiente && !seguirLeyendo.some((x) => x.slug === siguiente.slug)) {
+  seguirLeyendo.push(siguiente);
+}
 for (const { p } of relacionados) {
   if (seguirLeyendo.length >= 4) break;
   if (!seguirLeyendo.some((x) => x.slug === p.slug)) seguirLeyendo.push(p);
@@ -106,6 +133,8 @@ const esVivienda = post.data.serie === 'Vivienda y poder';
 const esCeuta = ['ceuta-fimi-y-la-frontera-informativa','lo-que-amplifico-la-crisis-de-ceuta','migracion-guerra-hibrida','ceuta-zona-gris-volumen-no-es-prueba','ceuta-melilla-2026-crisis-migratoria-arma-diplomatica','ceuta-factura-2026','frontera-sur-2026','geopolitica-migraciones-2026'].includes(post.slug);
 
 // Serie: posts hermanos por campo `serie` del frontmatter (orden por `serie_numero`).
+const lineaActual = LINEAS.find((l) => l.slug === post.data.linea);
+const investigaciones = INVESTIGACIONES.filter((inv) => inv.articulos.includes(post.slug));
 const serieNombre = post.data.serie ?? null;
 const serieDesc: Record<string, string> = {
   'Ceuta 2026': 'Serie de análisis sobre la crisis migratoria como arma diplomática',
@@ -230,6 +259,16 @@ const faqLd = faq.length
             </>
           )}
         </div>
+        {lineaActual && (
+          <p class="mt-3 text-sm font-semibold uppercase tracking-widest text-accent-700 dark:text-accent-300">
+            <a href={`/lineas/${lineaActual.slug}/`} class="hover:underline">Línea · {lineaActual.nombre} →</a>
+          </p>
+        )}
+        {investigaciones.map((inv) => (
+          <p class="mt-1 text-sm font-semibold text-slate-500 dark:text-slate-400">
+            <a href={`/investigaciones/${inv.slug}/`} class="hover:text-accent-600 hover:underline dark:hover:text-accent-400">Investigación · {inv.nombre} →</a>
+          </p>
+        ))}
         {seriePosts.length > 1 && serieIdx >= 0 && (
           <p class="mt-3 text-sm font-semibold uppercase tracking-widest text-accent-700 dark:text-accent-300">
             {serieNombre} · {serieIdx + 1}/{seriePosts.length}
@@ -345,7 +384,7 @@ const faqLd = faq.length
                 {p.slug === post.slug ? (
                   <span class="text-sm font-semibold text-accent-700 dark:text-accent-300">{i + 1}. {p.data.title} ←</span>
                 ) : (
-                  <a href={`/posts/${p.slug}`} class="text-sm text-slate-600 hover:text-accent-600 dark:text-slate-300 dark:hover:text-accent-400">
+                  <a href={`/posts/${p.slug}?utm_source=analisis&utm_medium=serie&utm_campaign=${post.slug}`} class="text-sm text-slate-600 hover:text-accent-600 dark:text-slate-300 dark:hover:text-accent-400">
                     {i + 1}. {p.data.title}
                   </a>
                 )}
@@ -405,7 +444,7 @@ const faqLd = faq.length
           <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white">Sigue leyendo</h2>
           <div class="mt-5 grid gap-4 sm:grid-cols-2">
             {seguirLeyendo.map((p) => (
-              <a href={`/posts/${p.slug}`} class="group block rounded-2xl border border-slate-200 p-6 transition hover:border-accent-600 dark:border-slate-800 dark:hover:border-accent-400">
+              <a href={`/posts/${p.slug}?utm_source=analisis&utm_medium=sigue-leyendo&utm_campaign=${post.slug}`} class="group block rounded-2xl border border-slate-200 p-6 transition hover:border-accent-600 dark:border-slate-800 dark:hover:border-accent-400">
                 <span class="text-xs font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500">{p.data.categoria}</span>
                 <h3 class="mt-2 font-serif text-xl font-bold text-slate-900 group-hover:text-accent-700 dark:text-white dark:group-hover:text-accent-400">
                   {p.data.title}

@@ -21,6 +21,7 @@ faq:
     a: "No. Esta semana los grupos analizados son en su gran mayoría feeds de una sola fuente y eco de prensa. No hay ningún grupo en banda crítica ni ninguna atribución de autoría, financiación o intención. Señal no es atribución."
   - q: "¿Qué significa «sincronía entre cuentas distintas»?"
     a: "Que varias cuentas diferentes publican el mismo contenido en una ventana corta de tiempo y ninguna domina el grupo. Es el patrón más parecido a una coordinación observable, pero sigue siendo una medida de forma: no dice quién está detrás ni por qué."
+linea: "metodo-fabulas"
 ---
 > **Corrección (30-oct-2026).** Este texto se apoyaba en FIMI, un sistema que he retirado. Sus recuentos de grupos y actividad no se sostienen como evidencia. He retirado los enlaces y no lo presento como observatorio.
 

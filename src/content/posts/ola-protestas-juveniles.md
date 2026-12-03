@@ -25,6 +25,7 @@ faq:
     a: "Una red de más de veinte cuentas anónimas de TikTok que difundió convocatorias en España desde el 18 de octubre y derivó a grupos privados de WhatsApp y Telegram. Su difusión está documentada; la identidad y la intención de sus titulares, no."
   - q: "¿Por qué mencionas el 29N?"
     a: "Porque la campaña electoral española coincide con la ola y con el debate sobre violencia, juventud y orden público. Mencionarlo no implica que las protestas tengan una finalidad electoral oculta."
+linea: "poder-instituciones"
 ---
 
 # La ola que cruza fronteras: lo que se sabe (y lo que no) de las protestas juveniles
