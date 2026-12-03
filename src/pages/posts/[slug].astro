@@ -134,6 +134,10 @@ const esCeuta = ['ceuta-fimi-y-la-frontera-informativa','lo-que-amplifico-la-cri
 
 // Serie: posts hermanos por campo `serie` del frontmatter (orden por `serie_numero`).
 const lineaActual = LINEAS.find((l) => l.slug === post.data.linea);
+const auditoria = post.data.auditoria_editorial;
+const auditoriaScore = auditoria
+  ? auditoria.tesis + auditoria.evidencia + auditoria.contraste + auditoria.causalidad + auditoria.conclusiones
+  : null;
 const investigaciones = INVESTIGACIONES.filter((inv) => inv.articulos.includes(post.slug));
 const serieNombre = post.data.serie ?? null;
 const serieDesc: Record<string, string> = {
@@ -319,6 +323,26 @@ const faqLd = faq.length
           </a>
           <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">{fimiTema.desc}. Sin clústeres, bandas ni atribuciones.</p>
         </div>
+      )}
+
+      {auditoria && auditoriaScore !== null && (
+        <section class="mt-8 rounded-2xl border border-slate-200 bg-slate-50/60 p-5 dark:border-slate-700 dark:bg-slate-900/40">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 class="text-sm font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">Auditoría editorial</h2>
+            <span class="font-mono text-sm font-bold text-accent-700 dark:text-accent-300">{auditoriaScore}/10</span>
+          </div>
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">
+            Evaluación manual de cinco criterios. No mide popularidad ni “calidad” global.
+            <a href="/como-se-construyen/#auditoria" class="font-medium text-accent-700 hover:underline dark:text-accent-400">Cómo se puntúa</a>.
+          </p>
+          <dl class="mt-4 grid grid-cols-2 gap-x-5 gap-y-2 text-sm sm:grid-cols-5">
+            <div><dt class="text-slate-500 dark:text-slate-400">Tesis</dt><dd class="font-semibold text-slate-800 dark:text-slate-100">{auditoria.tesis}/2</dd></div>
+            <div><dt class="text-slate-500 dark:text-slate-400">Evidencia</dt><dd class="font-semibold text-slate-800 dark:text-slate-100">{auditoria.evidencia}/2</dd></div>
+            <div><dt class="text-slate-500 dark:text-slate-400">Contraste</dt><dd class="font-semibold text-slate-800 dark:text-slate-100">{auditoria.contraste}/2</dd></div>
+            <div><dt class="text-slate-500 dark:text-slate-400">Causalidad</dt><dd class="font-semibold text-slate-800 dark:text-slate-100">{auditoria.causalidad}/2</dd></div>
+            <div><dt class="text-slate-500 dark:text-slate-400">Conclusiones</dt><dd class="font-semibold text-slate-800 dark:text-slate-100">{auditoria.conclusiones}/2</dd></div>
+          </dl>
+        </section>
       )}
 
       <div class="mt-10 rounded-2xl border border-accent-300 bg-accent-50/50 p-6 dark:border-accent-700 dark:bg-accent-950/30">
