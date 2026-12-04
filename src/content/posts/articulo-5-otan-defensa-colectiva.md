@@ -30,7 +30,7 @@ auditoria_editorial:
   contraste: 2
   causalidad: 2
   conclusiones: 2
-draft: true
+draft: false
 linea: "seguridad-defensa"
 ---
 
