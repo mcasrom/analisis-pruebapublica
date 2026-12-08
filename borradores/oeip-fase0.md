@@ -151,7 +151,7 @@ La portada está en **[oeip.pruebapublica.com](https://oeip.pruebapublica.com/?u
 - [Encuesta TIC en los hogares 2026, INE](https://www.ine.es/dyngs/Prensa/TICH2026.htm).
 - [CIS, estudios 3574 y 3586](https://www.cis.es/).
 
-![Firma editorial: Miguel Castillo, dirección editorial de OEIP](/oeip-firma.png)
+<figure style="margin:1.4rem 0 0;text-align:left"><img src="/oeip-firma.png" alt="Firma editorial de Miguel Castillo" width="340" height="113" loading="lazy" style="max-width:100%;height:auto"></figure>
 
 *Nota de elaboración:* este texto se apoya en las páginas publicadas de OEIP y en las fuentes enlazadas. Lo he redactado con asistencia de IA para el contraste y la redacción, con verificación manual de fuentes y cifras. Los errores de hecho, si los hay, son responsabilidad del autor y se corregirán.
 
