@@ -8,6 +8,8 @@ tags: ["OEIP", "encuestas", "indicadores públicos", "vivienda", "EPA", "CIS", "
 categoria: "análisis"
 image: "/oeip-fase0-og.png"
 image_alt: "OEIP · Medir no es estimar. Estimar no es acertar. Cinco análisis publicados."
+social_bsky: "Medir no es estimar. Estimar no es acertar. Abre OEIP: cinco expedientes, datos y límites. Sin evaluación electoral todavía."
+social_x: "Medir no es estimar. Estimar no es acertar. Abre OEIP: cinco expedientes, datos descargables y límites. Sin evaluación del 29N todavía."
 abstract_en: "OEIP is a new independent observatory of polls and public indicators in Spain. It opens in phase 0 with five analyses —housing, health, employment, technology and social context— and publishes sources, bases, aggregated data, corrections and limits. No electoral accuracy scores have been calculated yet."
 resumen:
   - "OEIP abre en fase 0 con cinco expedientes: vivienda, sanidad, empleo, tecnología y contexto social, con datos agregados descargables."
