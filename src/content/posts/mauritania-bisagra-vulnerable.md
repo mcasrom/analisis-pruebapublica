@@ -16,7 +16,7 @@ social_x: "Mauritania no es un vacío: es una bisagra entre el Sahel, el Atlánt
 social_bsky: "Mauritania no es un vacío: es una bisagra entre el Sahel, el Atlántico y Canarias. Hierro, gas, frontera con Malí y una autonomía limitada."
 author: "M. Castillo"
 assisted: "GenAI (documentación, contraste y edición)"
-draft: true
+draft: false
 faq:
   - q: "¿Mauritania controla la ruta migratoria hacia Canarias?"
     a: "No se puede afirmar en bloque. El Estado mauritano influye, coopera y externaliza parte del control, pero faltan datos granulares para separar disuasión, intercepción y desplazamiento de rutas."
