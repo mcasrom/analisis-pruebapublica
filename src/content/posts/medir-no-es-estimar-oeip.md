@@ -24,7 +24,7 @@ faq:
   - q: "¿Se puede calcular una tasa de esfuerzo con estos datos?"
     a: "No con lo publicado aquí. El IPV es un índice de variación, no un nivel de precio. La comparación se limita al crecimiento de precios, renta de los hogares y coste salarial en 2025, con definiciones y poblaciones distintas."
 draft: false
-no_social: true
+no_social: false
 linea: "metodo-fabulas"
 ---
 
