@@ -16,7 +16,7 @@ social_x: "Rusia no necesita cruzar una frontera para poner a prueba a la OTAN. 
 social_bsky: "La OTAN ve la amenaza híbrida, pero no siempre sabe cómo responder. El problema es de atribución, autoridad y coste."
 author: "M. Castillo"
 assisted: "GenAI (documentación, contraste y edición)"
-draft: true
+draft: false
 faq:
   - q: "¿Un ciberataque o un sabotaje activan el artículo 5?"
     a: "No automáticamente. El artículo 5 exige calificar un ataque armado y decidir una respuesta. Un incidente híbrido puede ser grave sin encajar en esa categoría; para eso existen consultas políticas, medidas nacionales y respuestas coordinadas."
