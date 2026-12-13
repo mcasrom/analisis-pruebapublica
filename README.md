@@ -307,3 +307,10 @@ Guía completa: [`docs/MEDICION.md`](docs/MEDICION.md). Separa lectores humanos 
 - Cada post lleva botones de **X, Bluesky, Mastodon, WhatsApp, Hacker News y LinkedIn**, todos con **UTM** (`?utm_source=…`) para atribuir el canal.
 - Campo opcional **`abstract_en`** (frontmatter): resumen en inglés que se renderiza en un bloque **«In English»** al inicio del post (para envíos a HN/Lobste.rs, anglófonos).
 - **Watchdog** `scripts/blog_watchdog_distribucion.py` (cron 2×/día): avisa por Telegram si un post reciente no se difundió en Mastodon/Bluesky.
+
+## Licencias
+
+- **Código:** AGPL-3.0 (`LICENSE`).
+- **Contenido editorial:** © 2026 M. Castillo / Prueba Pública; citas breves con atribución, reproducción íntegra o comercial no autorizada (`CONTENT-LICENSE.md`).
+- **Marca e identidad visual:** derechos reservados (`TRADEMARK.md`).
+- **Materiales de terceros:** conservan su licencia.
