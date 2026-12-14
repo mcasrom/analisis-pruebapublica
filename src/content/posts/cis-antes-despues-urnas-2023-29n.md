@@ -35,32 +35,33 @@ linea: "archivo-29n"
 
 ## Dos momentos, no uno
 
-La discusión sobre el CIS suele mezclar tres cosas: **voto directo**, **estimación de voto** y **resultado**. Son magnitudes distintas. En 2023 hay dos olas comparables; en 2026, de momento, solo la previa.
+La discusión mezcla tres cosas: **voto directo**, **estimación** y **resultado**. En 2023 hay dos olas comparables; en 2026, de momento, solo la previa.
 
 | Momento | Estudio | Campo | Entrevistas | Qué mide |
 |---|---|---|---:|---|
-| 2023, antes | CIS 3413 | 30 jun–5 jul | 4.164 | Intención declarada |
+| 2023, antes | CIS 3411 | 8–27 jun | 29.201 | Intención declarada |
+| 2023, antes | CIS 3413 | 30 jun–5 jul | 4.164 | Intención declarada (comprobación) |
 | 23J | — | 23 jul | — | Resultado oficial |
 | 2023, después | CIS 3420 | 1–12 sep | 10.101 | Recuerdo de voto |
 | 2026, antes | CIS 3584 | 7–30 oct | 45.074 | Intención y recuerdo |
 | 2026, antes | CIS 3587 | 10–17 nov | 8.034 | Estimación de voto |
 | 29N | — | 29 nov | — | Resultado provisional |
 
-*No uso el CIS 3411 (junio de 2023, 29.201 entrevistas) porque no está en el lote descargado. Queda como comprobación pendiente. Las muestras son distintas: esto compara grupos, no sigue a las mismas personas.*
+*El 3411 es la preelectoral grande; el 3413 se conserva como comprobación de julio. Las muestras son distintas: esto compara grupos, no sigue a las mismas personas.*
 
 ## 2023: el después fue peor que el antes
 
-En 2023, el CIS preelectoral (3413) quedó razonablemente cerca: **PP 30,6 · PSOE 31,3 · VOX 10,8 · Sumar 15,1**. El resultado fue **33,1 · 31,7 · 12,4 · 12,3**. El error medio en los cuatro partidos fue de **1,8 puntos**.
+El preelectoral grande de 2023, el 3411 (29.201 entrevistas, 8–27 de junio), quedó muy cerca: **PP 31,7 · PSOE 30,8 · VOX 11,0 · Sumar 12,7**. El resultado fue **33,1 · 31,7 · 12,4 · 12,3**; el error medio en los cuatro partidos, **1,0 punto**. El 3413 (4.164) dio **30,6 · 31,3 · 10,8 · 15,1**; error **1,8**.
 
-El postelectoral (3420), en cambio, dibujó otro país: **PP 28,1 · PSOE 33,7 · VOX 8,8 · Sumar 18,0**. El error medio subió a **4,1 puntos**. El recuerdo sobrevaloró al PSOE y a Sumar e infravaloró a PP y VOX.
+El postelectoral (3420, 10.101 entrevistas), en cambio, dibujó otro país: **PP 28,1 · PSOE 33,7 · VOX 8,8 · Sumar 18,0**. El error medio subió a **4,1 puntos**. El recuerdo sobrevaloró al PSOE y a Sumar e infravaloró a PP y VOX.
 
-El postelectoral no es la “verdad” de la elección: es otra encuesta, hecha a otras personas, con memoria y una pregunta distinta. Sirve para estudiar cómo se recuerda el voto; no para corregir el resultado.
+El postelectoral no es la “verdad”: es otra encuesta, con otras personas y memoria. Sirve para estudiar el recuerdo, no para corregir el resultado.
 
 ## 2026: la misma foto, otra escala
 
 El 3584 fue una macroencuesta de **45.074 entrevistas** entre el 7 y el 30 de octubre. Su **estimación** dio **PSOE 33,3 · PP 25,5 · VOX 18,4**. El **resultado provisional** del 29N (99,99 % escrutado) dio **PP 32,53 · PSOE 28,87 · VOX 16,10**. En escaños: PP 132 + UPN-PP 2 = 134; PSOE 116; VOX 52.
 
-La media actual —**26 sondeos de 16 casas**, última publicación el 23 de noviembre— daba **PP 31,48 · PSOE 28,82 · VOX 18,12**: clavó al PSOE, se quedó a un punto del PP e infló a VOX en dos. El error medio en los tres grandes fue de **1,04 puntos**; el del CIS 3587, de **4,6**. La pieza anterior usó una foto de **31 sondeos y 17 casas**; la diferencia es de composición y fecha, no de resultado.
+La media actual —**26 sondeos de 16 casas**, última publicación el 23 de noviembre— daba **PP 31,48 · PSOE 28,82 · VOX 18,12**: clavó al PSOE, se quedó a un punto del PP e infló a VOX en dos. El error medio en los tres grandes fue de **1,04 puntos**; el del CIS 3587, de **4,6**. La pieza anterior usó **31 sondeos y 17 casas**; cambia la composición y la fecha, no el resultado.
 
 ![Resultado provisional del 29N frente a la media de sondeos y las dos olas del CIS.](/cis-antes-despues-resultado.png)
 
@@ -75,13 +76,13 @@ Aquí hay que separar bases. La tabla siguiente usa el **voto declarado sobre qu
 | Reponderado por recuerdo (exploratorio) | 29,1 | 27,4 | 21,8 | 3,7 |
 | Resultado 29N (provisional) | 28,9 | 32,5 | 16,1 | — |
 
-El error medio es la media de las diferencias absolutas en PP, PSOE y VOX. La fila del reponderado no es un sondeo publicado: es una prueba **ex post** que ajusta el voto declarado para que el recuerdo de 2023 cuadre con el resultado. No es una receta mágica y no sustituye a una buena muestra.
+Error medio: media de diferencias absolutas en PP, PSOE y VOX. La fila del reponderado no es un sondeo publicado: es una prueba **ex post** que ajusta el voto declarado para que el recuerdo de 2023 cuadre con el resultado. No es una receta mágica y no sustituye a una buena muestra.
 
 ## El recuerdo ya venía torcido
 
 En el 3584, cerca de **cuatro de cada diez** entrevistados que nombraron una opción recordaban haber votado PSOE; menos de **uno de cada cuatro**, PP. El 41,8 % frente al 23,6 % dibuja una muestra que recuerda un 2023 más socialista de lo que fue.
 
-Eso no basta para explicar el desvío. El recuerdo falla por memoria, por ocultación y por composición de la muestra, y con estos datos no se puede separar cuánto pesa cada cosa. Pero sí muestra que la foto de octubre partía de un punto de partida deformado.
+No basta para explicar el desvío: el recuerdo falla por memoria, ocultación y composición, y no se puede separar cuánto pesa cada cosa. Pero la foto de octubre partía de un punto deformado.
 
 ## Edad, recuerdo y una hipótesis
 
@@ -89,7 +90,7 @@ El gráfico de edad permite comparar las cuatro olas: 2023 antes y después, y 2
 
 ![Voto declarado por edad en 2023 antes y después y en 2026 antes.](/cis-antes-despues-edad.png)
 
-*Elaboración propia con microdatos del CIS (3413, 3420 y 3584). Distintos grupos de edad; muestras distintas en cada ola: no es un panel. En 2023 se compara con Sumar; en 2026, con Frente Amplio.*
+*Elaboración propia con microdatos del CIS (3413, 3420 y 3584). El gráfico de edad usa 3413 (julio) como comprobación; la tabla principal usa 3411 (junio). Distintos grupos de edad; muestras distintas en cada ola: no es un panel. En 2023 se compara con Sumar; en 2026, con Frente Amplio.*
 
 En octubre de 2026, uno de cada cinco votantes que recordaba haber votado PP decía que iría a VOX. En sentido contrario iba el 8 %. Si VOX quedó por debajo de esa intención, una hipótesis es que parte de ese voto regresó al PP durante la campaña. Es una hipótesis, no un hallazgo: no hay panel ni seguimiento individual.
 
@@ -99,11 +100,11 @@ En octubre de 2026, uno de cada cinco votantes que recordaba haber votado PP dec
 
 ## Lo que el CIS ya desvió antes
 
-La historia ayuda a leer el 29N, pero no es una serie homogénea. Estos son casos documentados, no una secuencia completa: 2016, 2019, 2023, las europeas de 2024 y el 29N mezclan estudios, fechas y modelos distintos.
+La historia ayuda a leer el 29N, pero no es una serie homogénea: 2016, 2019, 2023, las europeas de 2024 y el 29N mezclan estudios, fechas y modelos.
 
 ![Casos documentados de desvío del CIS frente al resultado.](/cis-antes-despues-historial.png)
 
-*Selección de casos, no serie completa. 2016 y 2019: recopilación de Maldita.es. 2023: CIS 3413. 2024: CIS 3460, punto medio. 2026: CIS 3587 y resultado provisional del 29N.*
+*Selección de casos, no serie completa. 2016 y 2019: recopilación de Maldita.es. 2023: CIS 3411 (estimación). 2024: CIS 3460, punto medio. 2026: CIS 3587 y resultado provisional del 29N.*
 
 En las tres citas generales o europeas más recientes de esta selección —2023, 2024 y 2026— el PP queda por debajo de lo que luego vota. La brecha crece en las dos últimas. Eso es un indicio compatible con un **efecto de casa** persistente, no una prueba: la selección no es completa y el modelo del CIS no ha sido constante. La pieza del 30N lo decía con claridad: hacía falta una serie homogénea para medir el sesgo. Sigue haciendo falta.
 
@@ -137,12 +138,10 @@ Esta pieza se publica con el **resultado provisional** del 29N (99,99 % escrutad
 
 **¿Por qué comparar un sondeo con un resultado?** Un sondeo mide un momento anterior; parte del error puede ser cambio real. Pero la distancia se compara con las demás casas y con el propio CIS en distintos momentos.
 
-## En English
-
-Spain's public pollster was closer to the 2023 result before the election than in its post-election survey. Its 2026 pre-election macro-study repeated a familiar pattern: vote recall and declared intention are not the result. This piece compares the two moments and separates what the microdata show from what they cannot prove.
-
 ## Fuentes
 
+- [CIS 3411 · Estimación de voto (PDF)](https://www.cis.es/documents/d/guest/3411_Estimacionpdf)
+- [CIS 3411 · Microdatos (ZIP)](https://www.cis.es/documents/d/guest/MD3411)
 - [CIS 3584 · Preelectoral 29N](https://www.cis.es/es/w/avance-de-resultados-del-estudio-3584-preelectoral-elecciones-generales-2026-)
 - [CIS 3587 · Estimación de voto](https://www.cis.es/documents/d/guest/3587_estimacion-pdf)
 - CIS, estudios 3413 y 3420: microdatos y fichas en [cis.es](https://www.cis.es/)
