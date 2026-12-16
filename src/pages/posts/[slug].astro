@@ -12,6 +12,7 @@ import { INVESTIGACIONES } from '../../investigaciones';
 import { getCollection } from 'astro:content';
 import { getLikes } from '../../lib/db';
 import { readingTimeLabel } from '../../lib/readingTime';
+import { TEMAS_SLUGS } from '../../lib/newsletter';
 
 export async function getStaticPaths() {
   const posts = (await getCollection('posts')).filter((p) => !p.data.draft);
@@ -134,6 +135,20 @@ const esCeuta = ['ceuta-fimi-y-la-frontera-informativa','lo-que-amplifico-la-cri
 
 // Serie: posts hermanos por campo `serie` del frontmatter (orden por `serie_numero`).
 const lineaActual = LINEAS.find((l) => l.slug === post.data.linea);
+const temasPorLinea: Record<string, string[]> = {
+  'frontera-sur-mediterraneo': ['fronteras-y-migraciones'],
+  'seguridad-defensa': ['defensa'],
+  'orden-internacional': ['geopolitica-101'],
+  'economia-soberania': ['energia', 'comercio-y-aranceles'],
+  'metodo-fabulas': ['fabulas'],
+};
+const tagsTema = post.data.tags.map((t) => t.toLowerCase());
+const temasPost = new Set(temasPorLinea[post.data.linea || ''] || []);
+if (tagsTema.some((t) => t.includes('fimi') || t.includes('observatorio') || t.includes('desinformación'))) temasPost.add('fimi');
+if (tagsTema.some((t) => t.includes('cable') || t.includes('infraestructura') || t.includes('espacio'))) temasPost.add('infraestructura-critica');
+if (tagsTema.some((t) => t.includes('energía') || t.includes('energia') || t.includes('petróleo'))) temasPost.add('energia');
+if (tagsTema.some((t) => t.includes('comercio') || t.includes('arancel') || t === 'g20')) temasPost.add('comercio-y-aranceles');
+const temasNewsletterPost = [...temasPost].filter((slug) => TEMAS_SLUGS.has(slug));
 const auditoria = post.data.auditoria_editorial;
 const auditoriaScore = auditoria
   ? auditoria.tesis + auditoria.evidencia + auditoria.contraste + auditoria.causalidad + auditoria.conclusiones
@@ -175,12 +190,15 @@ const maxTitleLen = 140 - 23 - 3; // 114 (3 = comillas + espacio)
 const shareTitle = post.data.title.length > maxTitleLen
   ? post.data.title.slice(0, maxTitleLen - 1) + '…'
   : post.data.title;
-const shareBody = (src: string) => encodeURIComponent(`"${shareTitle}" ${withUtm(src)}`);
-const shareX = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`"${shareTitle}"`)}&url=${encodeURIComponent(withUtm('x'))}`;
-const shareBsky = `https://bsky.app/intent/compose?text=${shareBody('bluesky')}`;
-const shareMasto = `https://mastodon.social/share?text=${shareBody('mastodon')}`;
+const socialXText = (post.data.social_x || `"${shareTitle}"`).trim();
+const socialBskyText = (post.data.social_bsky || socialXText).trim();
+const socialMastoText = (post.data.social_bsky || post.data.social_x || `"${shareTitle}"`).trim();
+const shareX = `https://twitter.com/intent/tweet?text=${encodeURIComponent(socialXText)}&url=${encodeURIComponent(withUtm('x'))}`;
+const shareBsky = `https://bsky.app/intent/compose?text=${encodeURIComponent(`${socialBskyText} ${withUtm('bluesky')}`)}`;
+const shareMasto = `https://mastodon.social/share?text=${encodeURIComponent(`${socialMastoText} ${withUtm('mastodon')}`)}`;
 const shareHN = `https://news.ycombinator.com/submitlink?u=${encodeURIComponent(withUtm('hn'))}`;
 const shareLi = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(withUtm('linkedin'))}`;
+const linkedInCopy = `${socialBskyText}\n\n${withUtm('linkedin')}`;
 const waShare = `https://wa.me/?text=${encodeURIComponent(`${post.data.title} — ${withUtm('whatsapp')}`)}`;
 const shareTelegram = `https://t.me/share/url?url=${encodeURIComponent(withUtm('telegram'))}&text=${encodeURIComponent(post.data.title)}`;
 
@@ -346,7 +364,7 @@ const faqLd = faq.length
       )}
 
       <div class="mt-10 rounded-2xl border border-accent-300 bg-accent-50/50 p-6 dark:border-accent-700 dark:bg-accent-950/30">
-        <NewsletterForm variante="inline" />
+        <NewsletterForm variante="inline" conTemas={true} temasSeleccionados={temasNewsletterPost} />
       </div>
 
       <div class="mt-8">
@@ -383,6 +401,10 @@ const faqLd = faq.length
             class="rounded-full border border-slate-300 px-4 py-2 text-sm font-medium text-slate-600 transition hover:border-sky-700 hover:text-sky-700 dark:border-slate-700 dark:text-slate-300 dark:hover:border-sky-400 dark:hover:text-sky-400">
             in LinkedIn
           </a>
+          <button type="button" id="copy-linkedin" data-copy={linkedInCopy}
+            class="rounded-full border border-slate-300 px-4 py-2 text-sm font-medium text-slate-600 transition hover:border-sky-700 hover:text-sky-700 dark:border-slate-700 dark:text-slate-300 dark:hover:border-sky-400 dark:hover:text-sky-400">
+            Copiar texto LinkedIn
+          </button>
           <a href="/rss.xml" title="Suscríbete por RSS"
             class="rounded-full border border-slate-300 px-4 py-2 text-sm font-medium text-slate-600 transition hover:border-orange-500 hover:text-orange-600 dark:border-slate-700 dark:text-slate-300 dark:hover:border-orange-400 dark:hover:text-orange-400">
             📡 RSS
@@ -468,7 +490,7 @@ const faqLd = faq.length
           <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white">Sigue leyendo</h2>
           <div class="mt-5 grid gap-4 sm:grid-cols-2">
             {seguirLeyendo.map((p) => (
-              <a href={`/posts/${p.slug}?utm_source=analisis&utm_medium=sigue-leyendo&utm_campaign=${post.slug}`} class="group block rounded-2xl border border-slate-200 p-6 transition hover:border-accent-600 dark:border-slate-800 dark:hover:border-accent-400">
+              <a href={`/posts/${p.slug}?utm_source=analisis&utm_medium=sigue-leyendo&utm_campaign=${post.slug}`} aria-label={`Leer «${p.data.title}»`} class="group block rounded-2xl border border-slate-200 p-6 transition hover:border-accent-600 dark:border-slate-800 dark:hover:border-accent-400">
                 <span class="text-xs font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500">{p.data.categoria}</span>
                 <h3 class="mt-2 font-serif text-xl font-bold text-slate-900 group-hover:text-accent-700 dark:text-white dark:group-hover:text-accent-400">
                   {p.data.title}
@@ -507,3 +529,17 @@ const faqLd = faq.length
     <Sidebar />
   </div>
 </Layout>
+
+<script>
+  const copyLinkedIn = document.getElementById('copy-linkedin');
+  copyLinkedIn?.addEventListener('click', async () => {
+    const text = copyLinkedIn.getAttribute('data-copy') || '';
+    try {
+      await navigator.clipboard.writeText(text);
+      copyLinkedIn.textContent = 'Texto copiado';
+      setTimeout(() => { copyLinkedIn.textContent = 'Copiar texto LinkedIn'; }, 2000);
+    } catch {
+      copyLinkedIn.textContent = 'No se pudo copiar';
+    }
+  });
+</script>

@@ -91,7 +91,7 @@ const nav = [
         <a href={`/posts/${ultimo.slug}`} class="truncate text-slate-600 transition hover:text-accent-600 dark:text-slate-300 dark:hover:text-accent-400">
           {ultimo.data.title}
         </a>
-        <a href={`/posts/${ultimo.slug}`} class="shrink-0 font-semibold text-accent-600 hover:text-accent-700 dark:text-accent-400 dark:hover:text-accent-300">
+        <a href={`/posts/${ultimo.slug}`} aria-label={`Leer «${ultimo.data.title}»`} class="shrink-0 font-semibold text-accent-600 hover:text-accent-700 dark:text-accent-400 dark:hover:text-accent-300">
           Leer →
         </a>
       </div>

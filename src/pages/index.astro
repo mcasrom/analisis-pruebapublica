@@ -126,7 +126,7 @@ const jsonLd = {
         <ul class="divide-y divide-slate-200 dark:divide-slate-800">
           {posts.slice(0, 24).map((post) => (
             <li class="py-6">
-              <a href={`/posts/${post.slug}`} class="group block">
+              <a href={`/posts/${post.slug}`} aria-label={`Leer «${post.data.title}»`} class="group block">
                 <span class="text-sm text-slate-500">{fmt.format(post.data.pubDate)} · {post.data.categoria} · ⏱ {lecturaDe(post)}</span>
                 <h3 class="mt-1 font-serif text-2xl font-bold text-slate-900 transition group-hover:text-accent-700 dark:text-white dark:group-hover:text-accent-400">
                   {post.data.title}
