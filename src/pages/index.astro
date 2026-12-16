@@ -10,6 +10,17 @@ import { readingTimeLabel } from '../lib/readingTime';
 
 const posts = (await getCollection('posts')).filter((p) => !p.data.draft).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const destacado = posts.find((p) => p.slug === 'que-es-este-blog') || posts[0];
+const lecturasTop = [
+  'marruecos-2026-cinco-tableros',
+  'atlas-zona-gris-documentar-sin-atribuir',
+  'orden-mundial-no-es-g3-estable',
+  'mauritania-bisagra-vulnerable',
+  'articulo-5-otan-defensa-colectiva',
+  'otan-umbral-hibrido-detectar-no-es-decidir',
+].flatMap((slug) => {
+  const p = posts.find((x) => x.slug === slug);
+  return p ? [p] : [];
+});
 const lecturaDe = (p: (typeof posts)[number]) => (p.body ? readingTimeLabel(p.body) : '');
 const fmt = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -96,11 +107,32 @@ const jsonLd = {
 
   <section class="mx-auto mb-12 max-w-2xl">
     <NewsletterForm variante="card" />
+    <p class="mt-3 text-center text-xs text-slate-500 dark:text-slate-400">
+      Antes de suscribirte, puedes descargar la guía práctica:
+      <a href="/guia-leer-encuestas.pdf" class="font-semibold text-accent-700 underline underline-offset-4 hover:text-accent-600 dark:text-accent-400">Cómo leer una encuesta sin que te la cuelen (PDF)</a>.
+    </p>
   </section>
 
   <section class="mx-auto mb-12 max-w-2xl">
     <TelegramCta />
   </section>
+
+  {lecturasTop.length > 0 && (
+    <section class="mb-12">
+      <h2 class="border-b border-slate-200 pb-2 font-serif text-2xl font-bold text-slate-900 dark:border-slate-800 dark:text-white">
+        Lecturas más leídas
+      </h2>
+      <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Los análisis que más se abren, ordenados para empezar por lo que ya interesa.</p>
+      <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {lecturasTop.map((p) => (
+          <a href={`/posts/${p.slug}/?utm_source=analisis&utm_medium=portada&utm_campaign=top-lecturas`} aria-label={`Leer «${p.data.title}»`} class="group rounded-2xl border border-slate-200 p-4 transition hover:border-accent-600 dark:border-slate-800 dark:hover:border-accent-400">
+            <span class="text-[10px] font-semibold uppercase tracking-widest text-accent-600 dark:text-accent-400">{p.data.categoria}</span>
+            <span class="mt-1 block font-serif text-lg font-bold leading-snug text-slate-900 group-hover:text-accent-700 dark:text-white dark:group-hover:text-accent-400">{p.data.title}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
   <div class="grid gap-10 lg:grid-cols-[1fr_320px]">
     <div>
