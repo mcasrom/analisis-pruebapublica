@@ -123,6 +123,8 @@ La herramienta más útil no es perseguir filtraciones opacas, sino conservar lo
 - [LEAR consolidada de Portugal](https://www.cne.pt/sites/default/files/dl/legis_lear_consolidada_2026-07.pdf), artículo 60 revocado, y Lei 10/2000 sobre publicación de sondeos.
 - [Cómo leer una encuesta](https://elecciones29n.pruebapublica.com/como-leer.html?utm_source=analisis&utm_medium=crosspromo&utm_campaign=silencio-sondeos-29n), [metodología](https://elecciones29n.pruebapublica.com/metodologia.html?utm_source=analisis&utm_medium=crosspromo&utm_campaign=silencio-sondeos-29n) y [análisis territorial](https://elecciones29n.pruebapublica.com/territorio.html?utm_source=analisis&utm_medium=crosspromo&utm_campaign=silencio-sondeos-29n).
 
+**Sigue leyendo:** [El blackout y sus fronteras](/posts/blackout-fronteras-20261130/) · [Cómo leer una encuesta del 29N](/posts/como-leer-encuesta-29n/).
+
 *Nota sobre el proceso de elaboración:* este análisis se apoya en la LOREG, la legislación electoral comparada y la documentación metodológica del observatorio 29N. No reproduce porcentajes ni rangos de sondeos durante la veda. Lo he elaborado con asistencia de IA para el contraste y la redacción, bajo criterio y supervisión editorial humanos, con verificación manual de fuentes y cifras. Los errores de hecho, si los hay, son responsabilidad del autor y se corregirán.
 
 *@pruebapublica · analisis.pruebapublica.com*

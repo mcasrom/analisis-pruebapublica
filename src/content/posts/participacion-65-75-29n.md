@@ -135,4 +135,6 @@ El impacto depende de quiénes participan, cómo votan y dónde se movilizan. La
 - Ley Orgánica del Régimen Electoral General: circunscripciones y asignación de escaños.
 - Cálculos propios sobre el censo y los datos publicados; fecha de consulta: 15-nov-2026.
 
+**Sigue leyendo:** [El voto que no llega al escaño](/posts/voto-sin-escanio-2023/) · [Cómo se reparten los 350 escaños](/posts/como-se-reparten-los-escanos-ley-dhondt/).
+
 **Nota de elaboración.** Texto preparado con asistencia de IA para documentación y edición; revisado y asumido por **M. Castillo / @pruebapublica**.

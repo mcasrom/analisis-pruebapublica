@@ -8,6 +8,7 @@ assisted: "GenAI (documentación, contraste y redacción asistida)"
 categoria: "análisis"
 linea: "poder-instituciones"
 serie: "España 29-N"
+serie_numero: 7
 tags: ["29N", "voto exterior", "voto CERA", "voto por correo", "Junta Electoral", "desinformación", "zona gris", "España"]
 image: "/voto-exterior-29n-og.png"
 image_alt: "Voto exterior del 29N: casi el doble de votantes, un escaño y ninguna prueba de guerra híbrida."

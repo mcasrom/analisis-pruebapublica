@@ -158,4 +158,6 @@ La diferencia entre una encuesta y un resultado no es necesariamente un error de
 
 *Fuentes: [CIS 3584](https://www.cis.es/es/w/avance-de-resultados-del-estudio-3584-preelectoral-elecciones-generales-2026-), [voto provincial del observatorio](https://elecciones29n.pruebapublica.com/voto-provincial.html), [calendario y jornada electoral](https://elecciones29n.pruebapublica.com/noche-electoral.html) y [RD 806/2026](https://boe.es/buscar/doc.php?id=BOE-A-2026-20742). Las cifras provinciales son voto directo ponderado, no estimaciones de voto ni proyecciones de escaños.*
 
+**Sigue leyendo:** [Cómo leer una encuesta del 29N](/posts/como-leer-encuesta-29n/) · [El factor urna](/posts/factor-urna-29n/).
+
 > **Nota de elaboración:** Generado con IA generalista bajo supervisión del autor, **M. Castillo**. La verificación de fuentes y cifras es responsabilidad del autor. — **@pruebapublica**

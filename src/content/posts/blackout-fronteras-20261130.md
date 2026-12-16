@@ -124,6 +124,8 @@ La pregunta que deja el 29N no es solo quién ha vulnerado la ley. Es si una pro
 - [El Economista: dónde seguir las encuestas prohibidas](https://www.eleconomista.es/informalia/television/noticias/14030243/11/26/donde-ver-las-encuestas-prohibidas-en-espana-para-conocer-la-ultima-hora-de-las-previsiones-de-cara-a-las-elecciones.html).
 - [GESOP](https://www.gesop.net/es).
 
+**Sigue leyendo:** [El silencio de los sondeos antes del 29N](/posts/silencio-sondeos-29n/) · [Cómo leer una encuesta del 29N](/posts/como-leer-encuesta-29n/).
+
 *Este artículo no reproduce resultados de sondeos ni atribuye intenciones. Describe un mecanismo de circulación y su marco legal.*
 
 *Nota sobre el proceso de elaboración:* he elaborado este artículo con asistencia de IA generativa para la documentación, el contraste y la edición, bajo mi supervisión y responsabilidad. La verificación de cifras y enlaces es manual. Los errores de hecho, si los hay, son responsabilidad del autor y se corregirán. — **@pruebapublica**

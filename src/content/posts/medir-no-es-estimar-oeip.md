@@ -155,6 +155,8 @@ La portada está en **[oeip.pruebapublica.com](https://oeip.pruebapublica.com/?u
 
 <figure style="margin:1.4rem 0 0;text-align:left"><img src="/oeip-firma.png" alt="Firma editorial de Miguel Castillo" width="340" height="113" loading="lazy" style="max-width:100%;height:auto"></figure>
 
+**Sigue leyendo:** [Cómo leer una encuesta del 29N en 7 preguntas](/posts/como-leer-encuesta-29n/) · [El CIS no es la media](/posts/cis-diferencial-29n/).
+
 *Nota de elaboración:* este texto se apoya en las páginas publicadas de OEIP y en las fuentes enlazadas. Lo he redactado con asistencia de IA para el contraste y la redacción, con verificación manual de fuentes y cifras. Los errores de hecho, si los hay, son responsabilidad del autor y se corregirán.
 
 *@pruebapublica · analisis.pruebapublica.com*

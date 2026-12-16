@@ -140,6 +140,8 @@ He usado los resultados oficiales de 2019 y 2023 procesados en el observatorio 2
 
 No he incluido una comparación mecánica con 2016 porque la base de candidaturas y la agregación de partidos no son homogéneas. Tampoco he convertido la intención de voto actual en escaños: la media es nacional y el reparto es provincial.
 
+**Sigue leyendo:** [Cómo se reparten los 350 escaños: la ley D’Hondt](/posts/como-se-reparten-los-escanos-ley-dhondt/).
+
 *Nota sobre el proceso de elaboración:* este análisis se apoya en resultados oficiales y datos abiertos del observatorio 29N. Lo he elaborado con asistencia de IA para el contraste y la redacción, bajo criterio y supervisión editorial humanos, con verificación manual de cifras y enlaces. Los errores de hecho, si los hay, son responsabilidad del autor y se corregirán.
 
 *@pruebapublica · analisis.pruebapublica.com*
