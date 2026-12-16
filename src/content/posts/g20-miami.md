@@ -32,7 +32,7 @@ auditoria_editorial:
   contraste: 2
   causalidad: 2
   conclusiones: 2
-draft: true
+draft: false
 no_social: false
 social_x: "El G20 de Miami cerró con la Declaración de Doral: sin Brasil ni Sudáfrica, sin aranceles y con la agenda de Trump. #G20 #Miami #Geopolítica"
 social_bsky: "El G20 de Miami cerró con la Declaración de Doral: sin Brasil ni Sudáfrica, sin aranceles y con la agenda de Trump. #G20 #Miami #Geopolítica"
