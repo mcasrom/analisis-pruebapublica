@@ -1,6 +1,6 @@
 ---
 title: "Voto exterior del 29N: casi el doble de votantes, un escaño y ninguna prueba de guerra híbrida"
-description: "El voto exterior casi se duplicó, movió un escaño y acabó en la Junta Electoral. Qué está documentado, qué sigue siendo provisional y por qué «híbrido» exige más prueba."
+description: "El voto exterior casi se duplicó, movió un escaño y acabó en la JEC. Qué está documentado, qué es provisional y por qué «híbrido» exige más prueba."
 abstract_en: "Spain's overseas vote nearly doubled on 29 November and became a legal and narrative battleground. This piece separates documented frictions from fraud claims and foreign interference."
 pubDate: 2026-12-13T15:10:00+01:00
 author: "M. Castillo"

@@ -1,6 +1,6 @@
 ---
 title: "Medir no es estimar: abre OEIP, un observatorio de encuestas e indicadores públicos"
-description: "OEIP abre en fase 0 con cinco expedientes sobre vivienda, sanidad, empleo, tecnología y contexto social. Datos agregados, fuentes y límites; ninguna evaluación electoral todavía."
+description: "OEIP abre en fase 0 con cinco expedientes: vivienda, sanidad, empleo, tecnología y contexto social. Datos, fuentes y límites; sin evaluación electoral."
 pubDate: 2026-12-08
 author: "M. Castillo"
 assisted: "GenAI (documentación, contraste y redacción asistida); verificación personal de fuentes y cifras"

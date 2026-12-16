@@ -1,6 +1,6 @@
 ---
 title: "El artículo 5 de la OTAN: quién defiende a quién, cuándo y hasta dónde"
-description: "El artículo 5 no declara la guerra automáticamente. Qué obliga, quién decide, qué ocurrió en 2001 y por qué Ceuta y Melilla exigen una lectura jurídica precisa."
+description: "El artículo 5 no declara la guerra automáticamente. Qué obliga, quién decide y por qué Ceuta y Melilla exigen una lectura jurídica precisa."
 pubDate: 2026-12-04T08:00:00+01:00
 author: "M. Castillo"
 assisted: "GenAI (documentación, contraste y redacción asistida)"
