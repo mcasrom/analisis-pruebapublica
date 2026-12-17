@@ -103,7 +103,7 @@ La conversación sobre estos temas puede seguirse en el [Observatorio de lo publ
 ## Fuentes
 
 - [El Mundo · «Europa está al borde de la guerra, pero nadie quiere admitirlo» (14-15 dic. 2026)](https://www.elmundo.es/internacional/2026/12/14/6b2013b1fc6c83f3458b45c0.html)
-- [The Wall Street Journal · «Europe Is on the Brink of War. Nobody Wants to Admit It.» (12 dic. 2026)](https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf)
+- [The Wall Street Journal · «Europe Is on the Brink of War. Nobody Wants to Admit It.» (12 dic. 2026; requiere suscripción)](https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf)
 - [OTAN · Tratado de Washington (artículo 5)](https://www.nato.int/cps/en/natohq/official_texts_17120.htm)
 - [Consejo de la UE · Amenazas híbridas](https://www.consilium.europa.eu/es/policies/hybrid-threats/)
 
