@@ -1,0 +1,56 @@
+---
+type Producto = 'soluciones' | 'planificador' | 'vuelveqr' | 'negocio';
+
+interface Props {
+  slug: string;
+  producto?: Producto;
+}
+
+const { slug, producto = 'soluciones' } = Astro.props;
+const utm = `utm_source=analisis&utm_medium=cta&utm_content=${encodeURIComponent(slug)}`;
+const variants: Record<Producto, { kicker: string; title: string; text: string; href: string; label: string; note: string }> = {
+  soluciones: {
+    kicker: 'Proyectos propios',
+    title: 'Herramientas que mantengo en marcha',
+    text: 'Si te sirve este análisis, quizá te sirvan también las herramientas que desarrollo: Tarjeta Viva, VuelveQR para objetos perdidos, Agenda local-first, Negocio Visible y Protección Digital. Sin suscripciones obligatorias.',
+    href: `https://soluciones.pruebapublica.com/?${utm}&utm_campaign=soluciones-2026q4`,
+    label: 'Ver Soluciones',
+    note: 'El mismo autor de este blog. Sin registro para mirar.',
+  },
+  planificador: {
+    kicker: 'Planificador 2027 · gratis',
+    title: 'Un planificador anual con QR, sin registro',
+    text: 'Festivos de la Región de Murcia, fases lunares y el eclipse del 2 de agosto en A4 y B5. Se descarga en PDF y enlaza con la Agenda local-first.',
+    href: `https://soluciones.pruebapublica.com/?${utm}&utm_campaign=planificador-2027#planificador`,
+    label: 'Ver Planificador 2027',
+    note: 'El mismo autor de este blog. Gratis y sin registro.',
+  },
+  vuelveqr: {
+    kicker: 'VuelveQR',
+    title: 'Si se pierde una maleta, que pueda volver',
+    text: 'Etiquetas y códigos QR para maletas, mochilas, llaves o material escolar. Quien lo encuentre puede avisar al propietario sin ver sus datos personales.',
+    href: `https://tarjetas.pruebapublica.com/vuelveqr?${utm}&utm_campaign=vuelveqr-2026q4`,
+    label: 'Ver VuelveQR',
+    note: 'El mismo autor de este blog. Sin registro para crear el identificador.',
+  },
+  negocio: {
+    kicker: 'Negocio Visible',
+    title: 'Una ficha que se encuentra y se entiende',
+    text: 'Para pequeños negocios y entidades: servicios, horario, contacto y QR en una página propia, sin depender de una red social.',
+    href: `https://negocio.pruebapublica.com/?${utm}&utm_campaign=negocio-visible-2026q4`,
+    label: 'Ver Negocio Visible',
+    note: 'El mismo autor de este blog. Sin registro para ver el directorio.',
+  },
+};
+const v = variants[producto] ?? variants.soluciones;
+---
+<aside class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 dark:border-slate-700 dark:bg-slate-900/40" data-cta="soluciones" data-producto={producto} aria-label="Proyecto propio">
+  <p class="text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">{v.kicker}</p>
+  <h2 class="mt-1 font-serif text-xl font-bold text-slate-900 dark:text-white">{v.title}</h2>
+  <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{v.text}</p>
+  <a href={v.href} target="_blank" rel="noopener noreferrer"
+     class="mt-4 inline-flex items-center gap-2 rounded-full bg-slate-800 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-slate-900 dark:bg-slate-200 dark:text-slate-900 dark:hover:bg-white">
+    {v.label} <span aria-hidden="true">→</span>
+  </a>
+  <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">{v.note}</p>
+</aside>

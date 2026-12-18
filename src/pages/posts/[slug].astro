@@ -7,6 +7,7 @@ import CommentForm from '../../components/CommentForm.astro';
 import CommentList from '../../components/CommentList.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
 import TelegramCta from '../../components/TelegramCta.astro';
+import CtaSoluciones from '../../components/CtaSoluciones.astro';
 import { LINEAS } from '../../lineas';
 import { INVESTIGACIONES } from '../../investigaciones';
 import { getCollection } from 'astro:content';
@@ -79,11 +80,9 @@ const postUrl = `https://analisis.pruebapublica.com/posts/${post.slug}/`;
 // CTA cruzado blog → Radar FIMI: mapeo post → tema del radar (deep-link #tema)
 const fimiTemas = {
   frontera_sur: { nombre: 'Frontera Sur (España-Marruecos)', desc: 'coordinación y narrativas en la frontera sur' },
-  espana_elecciones: { nombre: 'España — elecciones generales (29-N)', desc: 'coordinación y amplificación en el proceso electoral' },
   defensa_espana: { nombre: 'España — defensa y amenazas híbridas', desc: 'defensa, amenazas híbridas y disuasión' },
   eeuu_politica: { nombre: 'Política y desinformación EEUU', desc: 'interferencia electoral y desinformación en EEUU' },
   oriente_medio: { nombre: 'Oriente Medio (Israel-Irán-Gaza)', desc: 'manipulación informativa en conflicto' },
-  elecciones: { nombre: 'Elecciones e interferencia electoral', desc: 'coordinación y amplificación en procesos electorales' },
   energia: { nombre: 'Energía (petróleo/gas/precios)', desc: 'narrativas energéticas y de suministro' },
   sahel: { nombre: 'Sahel (África Occidental)', desc: 'desinformación en el Sahel' },
   inteligencia_artificial: { nombre: 'Inteligencia artificial', desc: 'narrativas y amplificación sobre IA' },
@@ -94,11 +93,6 @@ const fimiPostMap = {
   'geopolitica-migraciones-2026': 'frontera_sur',
   'geopolitica-fronteras-2026': 'frontera_sur',
   'lo-que-amplifico-la-crisis-de-ceuta': 'frontera_sur',
-  'dereliction-of-duty-lealtad-bunkeriza-moncloa': 'espana_elecciones',
-  'dereliction-of-duty-ii-lo-que-la-constitucion-exigia': 'espana_elecciones',
-  'dereliction-of-duty-iv-el-control-parlamentario': 'espana_elecciones',
-  'espana-elecciones-29n-primera-lectura': 'espana_elecciones',
-  'elecciones-generales-2026-radar-fimi': 'espana_elecciones',
   'donroe-la-nueva-version-de-la-doctrina-monroe': 'eeuu_politica',
   'neocolonialismo-siglo-xxi-corolario-trump-monroe': 'eeuu_politica',
   'geopolitica-aranceles-2026': 'eeuu_politica',
@@ -109,8 +103,6 @@ const fimiPostMap = {
   'espana-gasto-defensa-1977-2025-salto-estrategico': 'defensa_espana',
   'ceuta-fimi-y-la-frontera-informativa': 'frontera_sur',
   'migracion-guerra-hibrida': 'frontera_sur',
-  'que-detecta-hoy-el-observatorio-fimi': 'elecciones',
-  'fimi-radar-que-vigila': 'elecciones',
   'el-zorro-que-queria-que-el-bosque-le-tuviera-miedo': 'defensa_espana',
   'geopolitica-petroleo-2026': 'energia',
   'geopolitica-oleoductos-2026': 'energia',
@@ -123,13 +115,20 @@ const fimiPostMap = {
 const fimiTema = fimiPostMap[post.slug] ? fimiTemas[fimiPostMap[post.slug]] : null;
 const fimiTemaUrls: Record<string, string> = {
   frontera_sur: 'https://fimi.viajeinteligencia.com/observatorio/ceuta/',
-  espana_elecciones: 'https://fimi.viajeinteligencia.com/observatorio/campana/',
-  elecciones: 'https://fimi.viajeinteligencia.com/observatorio/campana/',
 };
 const fimiTemaUrl = fimiPostMap[post.slug]
   ? (fimiTemaUrls[fimiPostMap[post.slug]] ?? 'https://fimi.viajeinteligencia.com/observatorio/')
   : null;
 // Cross-promo a Vivienda (serie «Vivienda y poder»): datos oficiales del microservicio.
+const ctaProducto: Record<string, 'soluciones' | 'planificador' | 'vuelveqr' | 'negocio'> = {
+  'marruecos-2026-cinco-tableros': 'soluciones',
+  'atlas-zona-gris-documentar-sin-atribuir': 'soluciones',
+  'orden-mundial-no-es-g3-estable': 'soluciones',
+  'mauritania-bisagra-vulnerable': 'soluciones',
+  'articulo-5-otan-defensa-colectiva': 'soluciones',
+  'geopolitica-educacion-pisa-2026': 'planificador',
+};
+const ctaSoluciones = ctaProducto[post.slug];
 const esVivienda = post.data.serie === 'Vivienda y poder';
 const esCeuta = ['ceuta-fimi-y-la-frontera-informativa','lo-que-amplifico-la-crisis-de-ceuta','migracion-guerra-hibrida','ceuta-zona-gris-volumen-no-es-prueba','ceuta-melilla-2026-crisis-migratoria-arma-diplomatica','ceuta-factura-2026','frontera-sur-2026','geopolitica-migraciones-2026'].includes(post.slug);
 
@@ -331,6 +330,8 @@ const faqLd = faq.length
       <div class="prose-editorial mt-8">
         <Content />
       </div>
+
+      {ctaSoluciones && <CtaSoluciones slug={post.slug} producto={ctaSoluciones} />}
 
       {fimiTema && fimiTemaUrl && (
         <div class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 dark:border-slate-700 dark:bg-slate-900/40">

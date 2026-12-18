@@ -83,7 +83,7 @@ El cruce con Maldita y Newtral suma **86 contrastes** en el tema (11 en banda al
 
 ## Cómo verificarlo
 
-- Registro actual: [Elecciones generales](https://fimi.viajeinteligencia.com/observatorio/campana/) · [Ficha de situación](https://fimi.viajeinteligencia.com/observatorio/campana/situacion/).
+- Datos electorales: [Observatorio 29N](https://elecciones29n.pruebapublica.com/).
 - **El radar anterior está retirado**; sus endpoints `/api/v1` y `/datos/bulos.json` ya no responden.
 - Reglas del juego: [qué puede ver —y qué no— el radar en campaña](/posts/elecciones-generales-2026-radar-fimi/)
 
