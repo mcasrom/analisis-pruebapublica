@@ -32,7 +32,7 @@ auditoria_editorial:
   contraste: 2
   causalidad: 2
   conclusiones: 2
-draft: true
+draft: false
 no_social: false
 social_x: "Europa no discute solo si hay guerra. Discute qué ocurre cuando un sabotaje deja víctimas y nadie quiere llamarlo ataque. Zona gris y el riesgo de 2027."
 social_bsky: "Europa no discute solo si hay guerra. Discute qué ocurre cuando un sabotaje deja víctimas y nadie quiere llamarlo ataque. Zona gris y el riesgo de 2027."
