@@ -151,6 +151,20 @@ La salida menos costosa combinaría alivio humanitario inmediato, apertura econ�
 
 *Datos a 26 de diciembre de 2026. La crisis evoluciona a diario; las cifras de 2026 son estimaciones y las fuentes van enlazadas en el texto.*
 
+## Acrónimos
+
+- **CEPAL** — Comisión Económica para América Latina y el Caribe (ONU).
+- **CIPS** — Cross-Border Interbank Payment System (sistema chino de pagos interbancarios transfronterizos).
+- **CSIS** — Center for Strategic and International Studies (centro de análisis estadounidense).
+- **EE. UU.** — Estados Unidos.
+- **GAESA** — Grupo de Administración Empresarial S.A. (conglomerado empresarial vinculado a las Fuerzas Armadas cubanas; según Washington, al menos el 40 % de la economía).
+- **IA** — Inteligencia artificial.
+- **ONEI** — Oficina Nacional de Estadística e Información (Cuba).
+- **ONU** — Organización de las Naciones Unidas.
+- **PIB** — Producto Interior Bruto.
+- **UE** — Unión Europea.
+- **URSS** — Unión de Repúblicas Socialistas Soviéticas.
+
 ## Fuentes y límites
 
 Los hechos y las cifras se apoyan en las fuentes enlazadas en el texto; las atribuciones de inteligencia y las informaciones sobre posibles operaciones militares se presentan como atribuciones, no como hechos probados. Las probabilidades de los escenarios son un juicio analítico a doce meses, no un modelo estadístico.
