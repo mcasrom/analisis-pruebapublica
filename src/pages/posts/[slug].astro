@@ -24,6 +24,19 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
+const enEquivalentes: Record<string, string> = {
+  'atlas-zona-gris-documentar-sin-atribuir': 'atlas-zona-gris-document-without-attribution',
+  'orden-mundial-no-es-g3-estable': 'world-order-not-a-stable-g3',
+  'marruecos-2026-cinco-tableros': 'morocco-2026-five-boards-one-strategy',
+};
+const enSlug = enEquivalentes[post.slug];
+const alternates = enSlug
+  ? [
+      { hreflang: 'es', href: `/posts/${post.slug}/` },
+      { hreflang: 'en', href: `/en/${enSlug}/` },
+    ]
+  : [];
+
 const { Content } = await post.render();
 const lectura = post.body ? readingTimeLabel(post.body) : '';
 const todos = (await getCollection('posts')).filter((p) => !p.data.draft).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
@@ -254,6 +267,7 @@ const faqLd = faq.length
   image={post.data.image}
   type="article"
   url={postUrl}
+  alternates={alternates}
   wide
 >
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c').replace(/>/g, '\\u003e')} slot="head" />
